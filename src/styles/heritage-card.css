@@ -478,3 +478,6 @@
 /* Longer translated dates (e.g. "ca. 100 v. Chr.") stay on one line; the brand name wraps instead. */
 .hb-card__date { white-space: nowrap; }
 .hb-card__brand { text-align: end; }
+
+/* Arabic letters join: spacing them apart breaks the words, so cards in right-to-left keep none (as on the map). */
+:root[dir='rtl'] .hb-card * { letter-spacing: 0; }

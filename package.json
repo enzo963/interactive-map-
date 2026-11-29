@@ -17,6 +17,7 @@
     "report:fields": "node scripts/field-queue.mjs",
     "check:search": "node scripts/search-audit.mjs",
     "check:values": "node scripts/check-values.mjs",
+    "check:consistency": "node scripts/check-consistency.mjs",
     "check:perf": "node scripts/perf-bench.mjs"
   },
   "dependencies": {

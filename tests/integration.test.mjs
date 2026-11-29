@@ -712,8 +712,8 @@ test('Site Details combines canonical cover/gallery once, with proper alt and so
   assert.equal($('.hb-gallery img').getAttribute('alt'), 'Historic stone gateway');
   assert.equal($('.hb-gallery a').getAttribute('href'), 'https://example.org/image-page');
   assert.match($('#credits').textContent, /Example photographer/);
-  assert.match($('#credits').textContent, /License unverified/);
-  assert.match($('#credits').textContent, /License unknown/);
+  assert.match($('#credits').textContent, /Licence unverified/);
+  assert.match($('#credits').textContent, /Licence unknown/);
   assert.doesNotMatch($('main').textContent, /UNCONFIRMED LICENSE LABEL/);
   await click($('.hb-gallery button'));
   assert.match($('.hb-lightbox').textContent, /Example heritage authority/);
@@ -725,9 +725,9 @@ test('Site Details shows verified license only with matching audited review; cam
     license_url: 'https://example.org/terms', sourceName: 'Fixture source', sourceUrl: 'https://example.org/photo' };
   await mountMediaSite({ galleryImages: [verified, { ...verified, src: '/unverified-detail.jpg', licenseStatus: 'unknown' }] });
   const entries = all('.hb-gallery__attribution');
-  assert.match(entries[0].textContent, /License: Verified fixture terms/);
+  assert.match(entries[0].textContent, /Licence: Verified fixture terms/);
   assert.equal(entries[0].querySelector('a[href="https://example.org/terms"]').textContent, 'Verified fixture terms');
-  assert.doesNotMatch(entries[1].textContent, /License: Verified fixture terms/);
+  assert.doesNotMatch(entries[1].textContent, /Licence: Verified fixture terms/);
 });
 
 test('Gallery handles thumbnail and viewer failures and continues to available images', async () => {
@@ -785,7 +785,7 @@ test('isolated real-source Python export flows through Heritage Card and Site De
   await click(card.querySelector('.hb-card__link'));
   assert.equal($('h1').textContent, fixture.name);
   assert.equal(all('.hb-gallery > li').length, 1);
-  assert.match($('#credits').textContent, /License: Fixture permission/);
+  assert.match($('#credits').textContent, /Licence: Fixture permission/);
   assert.doesNotMatch($('main').textContent, /data[\\/]raw|record_snapshot/);
   await click($('.hb-gallery button'));
   assert.equal($('.hb-lightbox__figure img').getAttribute('src'), fixture.coverImage.src);
@@ -827,8 +827,10 @@ test('advanced filters combine governorate, period and explicit unknown statuses
   sites.splice(0, sites.length, ...structuredClone(approvedSites));
   await mount('/explore?gov=baghdad&period=Ottoman&unesco=unknown&model=unknown');
   assert.equal($('h1').textContent, 'Baghdad heritage');
-  assert.equal(all('.hb-grid > li').length, 3);
+  // The Ottoman era: the three "Ottoman" cards and Al-Qishla ("Ottoman and British periods").
+  assert.equal(all('.hb-grid > li').length, 4);
   assert.ok(all('.hb-grid .hb-card__title').some((c) => c.textContent === 'Al-Wazir Mosque'));
+  assert.ok(all('.hb-grid .hb-card__title').some((c) => /Qishla/.test(c.textContent)));
   await navigate('/explore?model=no');
   assert.match($('.hb-empty').textContent, /No sites match/);
   await navigate('/explore?unesco=yes');

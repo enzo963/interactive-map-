@@ -5,6 +5,7 @@ import { filterSites } from './filters';
 import { normalizeSearchText, searchSites, getSearchNames, nameMatchShare } from './search';
 import { HERITAGE_CATEGORIES, getHeritageCategories } from './heritageCategories';
 import slugify from './slugify';
+import { erasOf, eraOrder } from '../data/periods';
 import { t as tr } from '../i18n';
 
 export const FLAG_FILTERS = [
@@ -163,9 +164,16 @@ function tally(sites, keysOf) {
       counts.set(key, (counts.get(key) ?? 0) + 1);
   return counts;
 }
+/** Filter values of a card: the eras its period names, then its civilization. */
 export const sitePeriods = (site) => [
-  ...new Set([site.period, site.civilization].filter((value) => value?.trim())),
+  ...new Set([...erasOf(site.period), site.civilization].filter((value) => value?.trim())),
 ];
+const periodRank = (id) => {
+  if (id === '__unknown__') return 10_000;
+  const era = eraOrder(id);
+  return era === -1 ? 1_000 : era;
+};
+
 export function getFacets(sites, input) {
   const all = complete(input),
     byLabel = (a, b) => a.label.localeCompare(b.label);
@@ -211,7 +219,9 @@ export function getFacets(sites, input) {
   return {
     governorates: options('governorates', (s) => getGovernorateKey(s.governorate), govs),
     kinds: options('kinds', (s) => typeSlug(s.siteType), kinds),
-    periods: options('periods', (s) => (sitePeriods(s).length ? sitePeriods(s) : ['__unknown__']), periods),
+    // Eras in historical order, then civilizations, then "Period not recorded".
+    periods: options('periods', (s) => (sitePeriods(s).length ? sitePeriods(s) : ['__unknown__']), periods)
+      .sort((a, b) => periodRank(a.id) - periodRank(b.id)),
     themes: options(
       'themes',
       getHeritageCategories,

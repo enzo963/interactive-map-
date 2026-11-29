@@ -113,9 +113,9 @@ function ImageAttribution({ image }) {
         ? <a href={source.url} target="_blank" rel="noopener noreferrer">{source.name || t('Image source')}<span className="sr-only"> ({t('opens in a new tab')})</span></a>
         : source.name}</>}
     </p>)}
-    <p>{state === 'verified' && image.license ? <>{t('License:')} {safeImageLink(image.license_url)
+    <p>{state === 'verified' && image.license ? <>{t('Licence:')} {safeImageLink(image.license_url)
       ? <a href={safeImageLink(image.license_url)} target="_blank" rel="noopener noreferrer">{image.license}</a> : image.license}</>
-      : state === 'restricted' ? t('Image use is restricted.') : state === 'unverified' ? t('License unverified; reuse permission has not been confirmed.') : t('License unknown; reuse permission has not been confirmed.')}</p>
+      : state === 'restricted' ? t('Image use is restricted.') : state === 'unverified' ? t('Licence unverified; reuse permission has not been confirmed.') : t('Licence unknown; reuse permission has not been confirmed.')}</p>
   </div>;
 }
 

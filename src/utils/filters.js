@@ -1,5 +1,6 @@
 import { getGovernorateKey } from '../data/governorates.js';
 import { normalizeSearchText } from './search.js';
+import { erasOf } from '../data/periods.js';
 
 // Selections accept a scalar or array: OR within one field, AND across fields.
 // Empty selections disable the field. Text fields use exact normalized matching.
@@ -32,12 +33,16 @@ export function filterByCategory(sites, category) {
   return filterText(sites, category, 'siteType');
 }
 
+/**
+ * A period choice is an era (src/data/periods.js), a civilization, or a card's exact period text,
+ * so links made before eras existed still find their cards.
+ */
 export function filterByPeriod(sites, period) {
   const choices = selections(period);
   return sites.filter(
     (site) =>
       choices.length === 0 ||
-      [site.period, site.civilization].some((value) => choices.includes(normalizeSearchText(value))) ||
+      [site.period, site.civilization, ...erasOf(site.period)].some((value) => choices.includes(normalizeSearchText(value))) ||
       (choices.includes('__unknown__') && !site.period?.trim() && !site.civilization?.trim()),
   );
 }

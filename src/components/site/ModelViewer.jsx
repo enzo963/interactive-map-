@@ -181,7 +181,7 @@ function Viewer({ embed, resource, name, registerViewer, timeoutMs, headingLevel
             resource.credit && `${t('Credit:')} ${resource.credit}`,
             resource.rightsHolder && `© ${resource.rightsHolder}`,
             resource.year,
-            resource.license && `${t('License:')} ${t(resource.license)}`,
+            resource.license && `${t('Licence:')} ${t(resource.license)}`,
           ]
             .filter(Boolean)
             .join(' · ')}

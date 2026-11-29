@@ -2,6 +2,7 @@ import de from './messages/de.js';
 import arText from './messages/ar-text.js';
 import en from './messages/en.js';
 import { createTranslator } from './translator.js';
+import { translateDate } from './dates.js';
 import { DEFAULT_LANGUAGE, getLanguage, isSupportedLanguage } from './languages.js';
 
 /**
@@ -60,9 +61,7 @@ export function tn(one, other, n, vars) {
 /** Card date labels written by utils/siteYears.js ("c. 100 BCE") in the interface language; authored text is kept. */
 export function tDate(label) {
   if (!label || current === DEFAULT_LANGUAGE) return label;
-  const match = /^c\. (\d+) (BCE|CE)$/.exec(label);
-  if (!match) return t(label);
-  return t(match[2] === 'BCE' ? 'c. {n} BCE' : 'c. {n} CE', { n: match[1] });
+  return translateDate(label, current) ?? t(label);
 }
 
 /** Number formatting in the interface language (1,234 / 1.234). */
