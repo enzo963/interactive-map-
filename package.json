@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:stress": "HB_STRESS=10 vite --port 5175 --strictPort",
     "build": "vite build",
     "build:pages": "node scripts/build-pages.mjs",
     "lint": "eslint .",
@@ -15,7 +16,8 @@
     "report:coverage": "node scripts/coverage-report.mjs",
     "report:fields": "node scripts/field-queue.mjs",
     "check:search": "node scripts/search-audit.mjs",
-    "check:values": "node scripts/check-values.mjs"
+    "check:values": "node scripts/check-values.mjs",
+    "check:perf": "node scripts/perf-bench.mjs"
   },
   "dependencies": {
     "@google/model-viewer": "4.4.0",

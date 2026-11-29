@@ -94,13 +94,20 @@ export function countActive(input) {
   );
 }
 const fold = normalizeSearchText;
+// Site types are few: slug each one once instead of once per card on every keystroke.
+const slugs = new Map();
+const typeSlug = (value) => {
+  if (!slugs.has(value)) slugs.set(value, slugify(value));
+  return slugs.get(value);
+};
 const flagValue = (value) =>
   value === 'yes' ? true : value === 'no' ? false : value === 'unknown' ? 'unknown' : null;
 export function applyFilters(sites, input, omit) {
   const f = complete(input);
   const selected = (field) => (omit === field ? undefined : f[field]);
-  const categories = new Map(sites.map((s) => [slugify(s.siteType), s.siteType]));
-  const kinds = selected('kinds')?.map((id) => categories.get(id) ?? id);
+  const chosenKinds = selected('kinds');
+  const categories = chosenKinds?.length ? new Map(sites.map((s) => [typeSlug(s.siteType), s.siteType])) : null;
+  const kinds = chosenKinds?.map((id) => categories?.get(id) ?? id);
   const matched = filterSites(omit === 'q' ? sites : searchSites(sites, f.q, { includeMetadata: true }), {
     governorate: selected('governorates'),
     category: kinds,
@@ -137,9 +144,10 @@ export function sortSites(sites, filters) {
       out.sort((a, b) => b.cardType.tier - a.cardType.tier || byName(a, b));
       break;
     case 'relevance': {
+      // Rank each card once, not on every comparison: sorting thousands of cards stays fast.
       const q = fold(filters.q).trim();
-      const rank = (s) => relevanceRank(s, q);
-      out.sort((a, b) => rank(a) - rank(b) || byName(a, b));
+      const ranks = new Map(out.map((s) => [s, relevanceRank(s, q)]));
+      out.sort((a, b) => ranks.get(a) - ranks.get(b) || byName(a, b));
       break;
     }
     default:
@@ -159,19 +167,23 @@ export const sitePeriods = (site) => [
   ...new Set([site.period, site.civilization].filter((value) => value?.trim())),
 ];
 export function getFacets(sites, input) {
-  const filters = complete(input),
+  const all = complete(input),
     byLabel = (a, b) => a.label.localeCompare(b.label);
+  // Every facet count shares the same search: run it once, then count within its matches.
+  const searched = all.q.trim() ? searchSites(sites, all.q, { includeMetadata: true }) : sites;
+  const filters = { ...all, q: '' };
+  const without = (field) => applyFilters(searched, filters, field);
   const options = (field, keysOf, labels) => {
-    const counts = tally(applyFilters(sites, filters, field), keysOf);
+    const counts = tally(without(field), keysOf);
     return [...labels].map(([id, label]) => ({ id, label: tr(label), count: counts.get(id) ?? 0 })).sort(byLabel);
   };
   const govs = new Map(
     sites.map((s) => [getGovernorateKey(s.governorate), s.governorate]).filter(([id]) => id),
   );
-  const kinds = new Map(sites.filter((s) => s.siteType).map((s) => [slugify(s.siteType), s.siteType]));
+  const kinds = new Map(sites.filter((s) => s.siteType).map((s) => [typeSlug(s.siteType), s.siteType]));
   const periods = new Map(sites.flatMap((s) => sitePeriods(s).map((value) => [value, value])));
   if (sites.some((s) => sitePeriods(s).length === 0)) periods.set('__unknown__', 'Period not recorded');
-  const typeCounts = tally(applyFilters(sites, filters, 'types'), (s) => String(s.cardType.tier));
+  const typeCounts = tally(without('types'), (s) => String(s.cardType.tier));
   const types = CARD_TYPES.map((t) => ({
     id: String(t.tier),
     label: tr(t.shortLabel) + (t.rankLabel ? ` · ${tr(t.rankLabel)}` : ''),
@@ -186,7 +198,7 @@ export function getFacets(sites, input) {
       count: typeCounts.get('0') ?? 0,
     });
   const statusOptions = (field, canonical) => {
-    const base = applyFilters(sites, filters, field);
+    const base = without(field);
     return STATUS_OPTIONS.map((o) => ({
       ...o,
       label: tr(o.label),
@@ -195,9 +207,10 @@ export function getFacets(sites, input) {
       ).length,
     }));
   };
+  const flagBase = without('flags');
   return {
     governorates: options('governorates', (s) => getGovernorateKey(s.governorate), govs),
-    kinds: options('kinds', (s) => slugify(s.siteType), kinds),
+    kinds: options('kinds', (s) => typeSlug(s.siteType), kinds),
     periods: options('periods', (s) => (sitePeriods(s).length ? sitePeriods(s) : ['__unknown__']), periods),
     themes: options(
       'themes',
@@ -210,7 +223,7 @@ export function getFacets(sites, input) {
     flags: FLAG_FILTERS.map((f) => ({
       id: f.id,
       label: tr(f.label),
-      count: applyFilters(sites, filters, 'flags').filter(f.test).length,
+      count: flagBase.filter(f.test).length,
     })),
   };
 }
