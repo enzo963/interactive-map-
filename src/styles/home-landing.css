@@ -1,109 +1,103 @@
-/* Home-only map panel. Its width aligns with the shared header search. */
-.hb-mapfirst--home { --panel-w: var(--hb-header-search-width); }
-
-.hb-mapfirst--home .hb-mapfirst__panel {
-  gap: 0;
-  padding: 0;
+/* =========================================================
+   Home map panel. Its width aligns with the shared header search. One horizontal gutter, one
+   vertical rhythm and hairline dividers between sections: intro, numbers, governorates, the card
+   preview, actions and the project links.
+   ========================================================= */
+.hb-mapfirst--home {
+  --panel-w: var(--hb-header-search-width);
+  --panel-pad: var(--hb-header-gutter);
+  --panel-gap: 1.15rem;
 }
 
-.hb-mapfirst--home .hb-mapfirst__intro,
-.hb-mapfirst--home .hb-mapfirst__regions,
-.hb-mapfirst--home .hb-mapfirst__preview,
-.hb-mapfirst--home .hb-mapfirst__actions,
-.hb-mapfirst--home .hb-mapfirst__more {
-  padding-inline: var(--hb-header-gutter);
-}
+.hb-mapfirst--home .hb-mapfirst__panel { gap: 0; padding: 0; }
+.hb-mapfirst--home .hb-mapfirst__panel > * { padding-inline: var(--panel-pad); }
+.hb-mapfirst--home .hb-mapfirst__panel > * + * { border-top: 1px solid var(--hb-rule); }
 
-.hb-mapfirst--home .hb-mapfirst__intro {
-  gap: .4rem;
-  padding-block: 1.125rem .9rem;
-}
-
-.hb-mapfirst--home .hb-mapfirst__title {
-  max-width: 19ch;
-  font-size: clamp(1.8rem, 2.35vw, 2.45rem);
-}
-
-.hb-mapfirst--home .hb-mapfirst__lede {
-  max-width: 44ch;
-  font-size: .875rem;
-  line-height: 1.45;
-}
-
-.hb-mapfirst--home .hb-mapfirst__regions { padding-block: .75rem 1rem; }
-
-.hb-mapfirst__regionbar {
-  display: flex;
+/* intro: the active display mode, the title and one sentence about what the map shows */
+.hb-mapfirst--home .hb-mapfirst__intro { gap: .55rem; padding-block: 1.35rem var(--panel-gap); }
+.hb-mapfirst__eyebrow {
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: .75rem;
+  gap: .5rem;
+  font-family: var(--hb-font-mono);
+  font-size: .72rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--hb-earth-text);
 }
-
-.hb-mapfirst--home .hb-mapfirst__regionlist {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: .45rem;
+.hb-mapfirst__dot {
+  width: .5rem;
+  height: .5rem;
+  border-radius: 50%;
+  background: var(--hb-terracotta);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--hb-terracotta) 22%, transparent);
 }
-
-.hb-mapfirst--home .hb-mapfirst__regionlist > li { display: flex; min-width: 0; }
-
-.hb-mapfirst--home .hb-mapfirst__regionlist .hb-mapfirst__region {
-  flex-direction: column;
-  justify-content: center;
-  gap: .15rem;
-  min-height: 3rem;
-  padding: .25rem;
-  line-height: 1.2;
-  text-align: center;
+.hb-mapfirst__eyebrow[data-mode='future'] .hb-mapfirst__dot {
+  background: var(--hb-ink);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--hb-ink) 18%, transparent);
 }
-
-.hb-mapfirst--home .hb-mapfirst__region--all {
-  width: auto;
-  min-height: 2.75rem;
-  padding: .3rem .6rem;
+.hb-mapfirst--home .hb-mapfirst__title { max-width: 18ch; font-size: clamp(1.75rem, 2.2vw, 2.3rem); }
+.hb-mapfirst--home .hb-mapfirst__lede { max-width: 42ch; font-size: .9rem; line-height: 1.5; }
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-motion='off']):not([data-motion='reduced']) .hb-mapfirst--home .hb-mapfirst__lede { animation: hb-mode-in .3s ease-out; }
 }
+@keyframes hb-mode-in { from { opacity: .35; } }
 
+/* numbers: four quiet figures in one row */
 .hb-mapfirst--home .hb-stats {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  background: var(--hb-desk);
+  grid-template-columns: repeat(4, auto);
+  justify-content: space-between;
+  margin: 0;
+  padding-block: .9rem;
+  border-bottom: 0;
 }
-
 .hb-home--map .hb-mapfirst--home .hb-stats__item {
-  min-height: 0;
-  padding: .7rem .2rem;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  justify-content: flex-end;
   gap: .3rem;
-  border-top: 0;
-  text-align: center;
+  min-height: 0;
+  padding: 0;
+  border: 0;
 }
+.hb-mapfirst--home .hb-stats__item + .hb-stats__item { padding-inline-start: .9rem; border-inline-start: 1px solid var(--hb-rule); }
+.hb-mapfirst--home .hb-stats__value { font-size: 1.6rem; }
+.hb-mapfirst--home .hb-stats__label { font-size: .72rem; line-height: 1.25; white-space: nowrap; }
 
-.hb-mapfirst--home .hb-stats__item + .hb-stats__item { border-inline-start: 1px solid var(--hb-rule); }
-.hb-mapfirst--home .hb-stats__label { font-size: .72rem; line-height: 1.25; }
-
-.hb-mapfirst__preview {
-  display: grid;
-  gap: 1rem;
-  padding-block: 1rem 1.25rem;
+/* governorates: a two-column list, name and count on one line; All of Iraq comes first */
+.hb-mapfirst--home .hb-mapfirst__regions { gap: .7rem; padding-block: var(--panel-gap); }
+.hb-mapfirst__regionbar { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; }
+.hb-mapfirst--home .hb-mapfirst__count { font-size: .75rem; }
+.hb-mapfirst--home .hb-mapfirst__regionlist { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem; }
+.hb-mapfirst--home .hb-mapfirst__regionlist > li { display: flex; min-width: 0; }
+.hb-mapfirst--home .hb-mapfirst__region {
+  min-height: 2.75rem;
+  padding: .4rem .7rem;
+  border-color: var(--hb-rule);
+  border-radius: 2px;
+  font-size: .85rem;
+  line-height: 1.2;
+  transition: border-color .15s var(--hb-ease), background-color .15s var(--hb-ease);
 }
+.hb-mapfirst--home .hb-mapfirst__region--all { font-weight: 600; }
+.hb-mapfirst--home .hb-mapfirst__regions > .hb-link { min-height: 2.25rem; font-size: .85rem; }
 
+/* card preview: a face-down deck beside its controls */
+.hb-mapfirst__preview { display: grid; gap: .85rem; padding-block: var(--panel-gap); }
 .hb-mapfirst__preview-title {
   font-family: var(--hb-font-serif);
-  font-size: clamp(1.45rem, 2vw, 1.85rem);
+  font-size: 1.3rem;
   font-weight: 500;
-  line-height: 1.1;
+  line-height: 1.15;
 }
-
+.hb-mapfirst__preview-title:focus { outline: none; }
 .hb-mapfirst__preview-grid {
   display: grid;
-  grid-template-columns: minmax(0, 13rem) minmax(5.75rem, 1fr);
+  grid-template-columns: minmax(0, 11rem) minmax(6rem, 1fr);
   align-items: center;
-  gap: clamp(.75rem, 1.8vw, 1.5rem);
+  gap: 1.25rem;
 }
-
-.hb-mapfirst__stack {
-  position: relative;
-  isolation: isolate;
-  margin: .35rem;
-}
-
+.hb-mapfirst__stack { position: relative; isolation: isolate; margin: .3rem; }
 .hb-mapfirst__stack[data-stacked='true']::before,
 .hb-mapfirst__stack[data-stacked='true']::after {
   content: '';
@@ -113,21 +107,10 @@
   border: 1px solid var(--hb-rule-strong);
   border-radius: 3px;
   background: var(--hb-sand);
-  transform: rotate(-4deg);
+  transform: rotate(-3deg);
 }
-
-.hb-mapfirst__stack[data-stacked='true']::after {
-  transform: rotate(3deg);
-  background: var(--hb-paper-raised);
-}
-
-.hb-mapfirst__preview-controls {
-  display: grid;
-  justify-items: stretch;
-  gap: .5rem;
-  min-width: 0;
-}
-
+.hb-mapfirst__stack[data-stacked='true']::after { transform: rotate(2deg); background: var(--hb-paper-raised); }
+.hb-mapfirst__preview-controls { display: grid; justify-items: stretch; gap: .5rem; min-width: 0; }
 .hb-mapfirst__reveal {
   position: absolute;
   inset: 0;
@@ -136,21 +119,14 @@
   background: transparent;
   cursor: pointer;
 }
-
 .hb-mapfirst__reveal:hover { box-shadow: inset 0 0 0 2px var(--hb-terracotta-deep); }
-
-.hb-mapfirst__preview-hint {
-  font-size: .875rem;
-  color: var(--hb-earth-text);
-}
-
+.hb-mapfirst__preview-hint { font-size: .85rem; line-height: 1.5; color: var(--hb-earth-text); }
 .hb-mapfirst__preview-controls .hb-btn {
   min-height: 2.75rem;
   padding: .4rem .5rem;
   text-align: center;
   overflow-wrap: anywhere;
 }
-
 .hb-mapfirst__preview-controls .hb-btn:disabled {
   opacity: .6;
   cursor: default;
@@ -159,19 +135,72 @@
   color: var(--hb-earth-text);
 }
 
+/* actions: two equal buttons, the full map as a link beneath */
 .hb-mapfirst--home .hb-mapfirst__actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
   margin: 0;
-  padding-block: 1rem;
-  border-top: 1px solid var(--hb-rule);
+  padding-block: var(--panel-gap) .5rem;
 }
+.hb-mapfirst--home .hb-mapfirst__actions .hb-btn { padding-inline: .75rem; }
+.hb-mapfirst--home .hb-mapfirst__actions .hb-link { grid-column: 1 / -1; justify-self: start; font-size: .88rem; }
 
+/* project links: the footer's pages, one quiet line at the foot of the panel */
 .hb-mapfirst--home .hb-mapfirst__more {
   display: block;
   margin: 0;
-  padding-block: .75rem;
+  margin-top: auto;
+  padding-block: .35rem;
+  font-family: var(--hb-font-sans);
+  letter-spacing: 0;
+  text-transform: none;
 }
+.hb-mapfirst--home .hb-mapfirst__more ul { display: flex; flex-wrap: wrap; gap: 0 1.1rem; list-style: none; }
+.hb-mapfirst--home .hb-mapfirst__more a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-size: .8rem;
+  color: var(--hb-earth-text);
+  text-decoration: none;
+}
+.hb-mapfirst--home .hb-mapfirst__more a:hover { color: var(--hb-ink); text-decoration: underline; text-underline-offset: .25em; }
 
+/* =========================================================
+   Single-screen landing. While Home is mounted (data-view="landing" on <html>) the document does not
+   scroll: the header and the map with its panel share the window, the panel scrolls on its own, and the
+   footer is left to the other pages (its project links sit at the foot of the panel).
+   ========================================================= */
+:root[data-view='landing'] { overflow: hidden; height: 100%; scrollbar-gutter: auto; }
+:root[data-view='landing'] body { overflow: hidden; height: 100%; }
+:root[data-view='landing'] .hb-footer { display: none; }
+.hb-home--landing .hb-mapfirst { min-height: 0; border-bottom: 0; }
+/* positioned, so visually hidden status text stays inside the scrolling panel instead of lengthening the page */
+.hb-home--landing .hb-mapfirst__panel { position: relative; }
+
+/* tablets and phones: the map on top, the panel below it as a scrolling sheet; together they fill the window */
 @media (max-width: 62rem) {
-  .hb-mapfirst--home .hb-mapfirst__map { height: clamp(16rem, 46svh, 28rem); }
-  .hb-mapfirst__preview-grid { grid-template-columns: minmax(0, 13rem) minmax(5.75rem, 10rem); }
+  .hb-home--landing .hb-mapfirst {
+    height: calc(100svh - var(--hb-header-height, 9rem));
+    grid-template-rows: minmax(0, 1fr) minmax(0, 46%);
+  }
+  .hb-home--landing .hb-mapfirst__map { height: auto; }
+  .hb-home--landing .hb-mapfirst__panel { overflow-y: auto; overscroll-behavior: contain; }
+  .hb-home--landing .hb-mapfirst__more { display: block; }
+  .hb-mapfirst--home .hb-mapfirst__regionlist { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 30rem) {
+  .hb-mapfirst--home .hb-mapfirst__regionlist { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hb-mapfirst--home .hb-stats__value { font-size: 1.35rem; }
+  .hb-mapfirst--home .hb-stats__item + .hb-stats__item { padding-inline-start: .6rem; }
+  .hb-mapfirst--home .hb-stats__label { font-size: .68rem; }
+  .hb-mapfirst__preview-grid { grid-template-columns: minmax(0, 10rem) minmax(5.75rem, 1fr); gap: 1rem; }
+}
+@media (max-width: 62rem) and (orientation: landscape) and (max-height: 32rem) {
+  /* short landscape phones: map and panel side by side again */
+  .hb-home--landing .hb-mapfirst { grid-template-columns: minmax(0, 1fr) minmax(16rem, 42%); grid-template-rows: minmax(0, 1fr); }
+  .hb-home--landing .hb-mapfirst__panel { border-top: 0; border-inline-start: 1px solid var(--hb-rule-strong); }
+  :root[dir='rtl'] .hb-home--landing .hb-mapfirst__map { grid-column: 1; grid-row: 1; }
+  :root[dir='rtl'] .hb-home--landing .hb-mapfirst__panel { grid-column: 2; grid-row: 1; }
 }

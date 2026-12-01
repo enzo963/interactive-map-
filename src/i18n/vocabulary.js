@@ -27,6 +27,7 @@ export const GOVERNORATES = {
   najaf: term('النجف', 'Nadschaf'),
   qadisiyyah: term('القادسية', 'Al-Qadisiyya'),
   wasit: term('واسط', 'Wasit'),
+  brandenburg: term('براندنبورغ (ألمانيا)', 'Brandenburg (Deutschland)'),
 };
 
 export const COUNTRIES = {
@@ -88,6 +89,10 @@ export const SITE_TYPES = {
   'historic building': term('مبنى تاريخي', 'Historisches Gebäude'),
   'historic district': term('حي تاريخي', 'Historisches Viertel'),
   'sample card': term('بطاقة نموذجية', 'Musterkarte'),
+  artefact: term('قطعة أثرية', 'Artefakt'),
+  'architectural element': term('عنصر معماري', 'Architekturelement'),
+  landscape: term('مشهد طبيعي', 'Landschaft'),
+  'digital study': term('دراسة رقمية', 'Digitale Studie'),
 };
 
 export const PERIODS = {

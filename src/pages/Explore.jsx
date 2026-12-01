@@ -11,7 +11,7 @@ import FilterPanel from '../components/explore/FilterPanel';
 import ActiveFilters from '../components/explore/ActiveFilters';
 import useSiteFilters from '../hooks/useSiteFilters';
 import useDocumentTitle from '../hooks/useDocumentTitle';
-import { getAllSites } from '../services/siteService';
+import { useSites } from '../display/DisplayModeContext';
 import { SORTS, applyFilters, getFacets, sortSites, serializeFilters } from '../utils/filterSites';
 import { cardsLabel } from '../utils/archiveStats';
 import '../styles/pages.css';
@@ -19,7 +19,7 @@ import { t } from '../i18n';
 
 export default function Explore() {
   useDocumentTitle('Explore Cards — History in Cards');
-  const sites = useMemo(() => getAllSites(), []);
+  const sites = useSites();
   const { filters, setFilters, clear, activeCount } = useSiteFilters();
   const [panelOpen, setPanelOpen] = useState(false);
 

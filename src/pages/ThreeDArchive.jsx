@@ -7,7 +7,7 @@ import ModelMetadata from '../components/site/ModelMetadata';
 import MediaAttribution from '../components/site/MediaAttribution';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 import { useSearchParams } from '../router/RouterContext';
-import { getAllSites } from '../services/siteService';
+import { useSites } from '../display/DisplayModeContext';
 import { getModelLibrary, searchModelLibrary } from '../utils/modelResources';
 import { normalizeSearchText } from '../utils/search';
 import { t, tn } from '../i18n';
@@ -17,7 +17,8 @@ const unknown = '__unknown__';
 const valueOf = (value) => value || unknown;
 export default function ThreeDArchive() {
   useDocumentTitle('3D Model Library — History in Cards');
-  const entries = useMemo(() => getModelLibrary(getAllSites()), []);
+  const sites = useSites();
+  const entries = useMemo(() => getModelLibrary(sites), [sites]);
   const [params, setParams] = useSearchParams();
   const query = params.get('q') || '';
   const format = params.get('format') || '';

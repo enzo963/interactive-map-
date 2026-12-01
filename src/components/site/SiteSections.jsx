@@ -5,7 +5,8 @@ import MediaAttribution from './MediaAttribution';
 import { mediaLicenseState } from '../../utils/mediaAttribution';
 import '../../styles/site-details.css';
 import '../../styles/phase4.css';
-import { currentLocale, t } from '../../i18n';
+import { currentLocale, t, tn } from '../../i18n';
+import SmartLink from '../common/SmartLink';
 
 // Scoped to this wrapper; map and card internals retain their own styles.
 const sectionLayoutStyles = `
@@ -224,7 +225,7 @@ export function SiteVideos({ videos, name }) {
 const isExternal = (url) => /^https?:\/\//i.test(url);
 
 /** Documentation: methods, project metadata (date, team, equipment, notes) and structured digital assets. */
-export function Documentation({ types, note, meta, assets }) {
+export function Documentation({ types, note, meta, assets, teamModels = 0 }) {
   const rows = meta
     ? [
         [t('Documented'), meta.date],
@@ -237,6 +238,12 @@ export function Documentation({ types, note, meta, assets }) {
   return (
     <div className="hb-prose">
       {note && <p>{note}</p>}
+      {teamModels > 0 && (
+        <p>
+          {tn('The History in Cards team recorded {n} 3D model of this place.', 'The History in Cards team recorded {n} 3D models of this place.', teamModels)}{' '}
+          <SmartLink className="hb-link" href="/our-work#work-models">{t('See all of the team’s 3D documentation')}</SmartLink>
+        </p>
+      )}
       {types.length > 0 && (
         <ul className="hb-chips hb-chips--row" aria-label={t('Types of documentation')}>
           {types.map((type) => <li className="hb-tag hb-tag--static" key={type}>{t(type)}</li>)}

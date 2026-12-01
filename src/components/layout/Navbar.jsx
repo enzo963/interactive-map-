@@ -3,6 +3,7 @@ import SmartLink from '../common/SmartLink';
 import SearchAutocomplete from '../common/SearchAutocomplete';
 import LanguageSwitcher from './LanguageSwitcher';
 import ThemeToggle from './ThemeToggle';
+import DisplayModeToggle from './DisplayModeToggle';
 import { useI18n } from '../../i18n/I18nContext';
 import { useLocation, useNavigate } from '../../router/RouterContext';
 import '../../styles/layout.css';
@@ -77,6 +78,8 @@ export default function Navbar({ query, setQuery }) {
         >
           {open ? t('common.close') : t('nav.menu')}
         </button>
+
+        <DisplayModeToggle />
 
         <div className="hb-tools">
           <LanguageSwitcher />

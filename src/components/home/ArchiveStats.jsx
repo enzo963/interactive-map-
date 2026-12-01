@@ -6,7 +6,7 @@ export default function ArchiveStats({ stats }) {
   const items = [
     { value: stats.cards, label: 'Cards' },
     { value: stats.types, label: 'Types' },
-    { value: stats.governorates, label: 'Governorates' },
+    { value: stats.governorates, label: 'Regions' },
     { value: stats.models, label: 'Digital Models' },
   ];
 

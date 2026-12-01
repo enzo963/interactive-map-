@@ -28,7 +28,8 @@
       "centroscavitorino.it", "dainst.org", "cwgc.org", "bisi.ac.uk", "asor.org", "cdli.mpiwg-berlin.mpg.de", "syriaca.org", "pleiades.stoa.org",
       "metmuseum.org", "resources.metmuseum.org",
       "aliph-foundation.org", "wmf.org", "archnet.org", "3d.iconem.com",
-      "mesopotamiaheritage.org", "monumentsofmosul.com", "mosul-heritage.com", "diarna.org"
+      "mesopotamiaheritage.org", "monumentsofmosul.com", "mosul-heritage.com", "diarna.org",
+      "landesmuseum-brandenburg.de"
     ],
     "3": [
       "en.wikipedia.org", "worldhistory.org", "encyclopedia.com", "academia.edu", "artsandculture.google.com",
@@ -45,6 +46,7 @@
   "sourceTypeTiers": {
     "academic-publication": "2",
     "excavation-report": "2",
-    "news-report": "3"
+    "news-report": "3",
+    "team-documentation": "2"
   }
 }

@@ -4,7 +4,7 @@ import DeckTile from '../components/decks/DeckTile';
 import SmartLink from '../components/common/SmartLink';
 import StatePanel from '../components/common/StatePanel';
 import useDocumentTitle from '../hooks/useDocumentTitle';
-import { getAllSites } from '../services/siteService';
+import { useSites } from '../display/DisplayModeContext';
 import { getGovernorateDecks, getSpecialDecks, getThematicDecks } from '../utils/decks';
 import '../styles/pages.css';
 import { t } from '../i18n';
@@ -53,7 +53,7 @@ function DeckSection({ id, title, description, decks, emptyMessage }) {
 
 export default function Decks() {
   useDocumentTitle('Decks — History in Cards');
-  const sites = useMemo(() => getAllSites(), []);
+  const sites = useSites();
   const governorates = useMemo(() => getGovernorateDecks(sites), [sites]);
   const special = useMemo(() => getSpecialDecks(sites), [sites]);
   const thematic = useMemo(() => getThematicDecks(sites).filter((deck) => deck.count > 0), [sites]);
@@ -72,7 +72,7 @@ export default function Decks() {
         <DeckSection
           id="decks-gov"
           title={t('Governorate Decks')}
-          description={t('Browse the archive by place. Each deck brings together cards from one Iraqi governorate.')}
+          description={t('Browse the archive by place. Each deck brings together the cards of one governorate or region.')}
           decks={governorates}
           emptyMessage={t('Governorate decks will appear here when they are available in the archive.')}
         />

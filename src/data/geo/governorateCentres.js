@@ -23,4 +23,5 @@ export const GOVERNORATE_CENTRES = {
   salahaldin: [34.61, 43.68], // Tikrit
   sulaymaniyah: [35.56, 45.43], // Sulaymaniyah
   wasit: [32.51, 45.82], // Kut
+  brandenburg: [52.41, 12.55], // Brandenburg an der Havel (outside Iraq)
 };

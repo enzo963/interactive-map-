@@ -23,7 +23,7 @@ window.HTMLDialogElement.prototype.close = function () { this.open = false; this
 const { createRoot } = await import('react-dom/client');
 const server = await createTestServer(import.meta.url);
 const App = (await server.ssrLoadModule('/src/App.jsx')).default;
-const { getAllSites } = await server.ssrLoadModule('/src/services/siteService.js');
+const { getAllSites, getTeamSites } = await server.ssrLoadModule('/src/services/siteService.js');
 const { normalizeSites } = await server.ssrLoadModule('/src/utils/siteAdapter.js');
 const { matchRoute } = await server.ssrLoadModule('/src/router/matchRoute.js');
 const { routes } = await server.ssrLoadModule('/src/routes.jsx');
@@ -66,11 +66,13 @@ function button(text) {
   assert.ok(element, `Missing button: ${text}`);
   return element;
 }
-async function mount(path = '/', fixtures = false) {
+// Archive features are exercised on the whole collection (Future Vision). The display-mode tests below
+// mount with `mode: null`, which renders the App exactly as visitors get it: on the Current Project.
+async function mount(path = '/', fixtures = false, mode = 'future') {
   if (fixtures) sites.push(...structuredClone(fixtureSites));
   await matchRoute(routes, new URL(path, window.location.href).pathname)?.route.load?.();
   window.history.replaceState(null, '', path);
-  await act(async () => { root.render(React.createElement(App)); });
+  await act(async () => { root.render(React.createElement(App, mode ? { initialMode: mode } : null)); });
 }
 async function click(element) {
   assert.ok(element, 'Click target must exist');
@@ -304,7 +306,8 @@ test('every published card opens a useful Site Details page with no empty sectio
     assert.ok(all('.hb-facts__row dd').every((dd) => !/^(unknown|not-established|not-recorded)$/i.test(dd.textContent.trim())), `${label}: no "unknown" values`);
     assert.ok(all('#sources li').length >= 1, `${label}: sources`);
     assert.equal(all('main .hb-state[data-state="unavailable"]').length, 0, `${label}: no empty-state panels`);
-    assert.equal(Boolean($('#location')), site.mapPosition === 'verified', `${label}: map only with a verified position`);
+    // A team card's place of recording is drawn like a verified position and labelled as such.
+    assert.equal(Boolean($('#location')), ['verified', 'recorded'].includes(site.mapPosition), `${label}: map only with a verified position or place of recording`);
     assert.match(facts, /Map position/, `${label}: map position status is stated`);
     assert.equal(Boolean($('#model')), site.modelResources.length > 0, `${label}: 3D only when present`);
     for (const section of all('main .hb-site__section')) {
@@ -610,6 +613,65 @@ test('Home stack reveals filtered random cards only after a draw and keeps previ
   assert.match(title(), /Hatra/);
 });
 
+const modeButton = (label) => all('.hb-mode__option').find((item) => item.textContent.startsWith(label));
+
+test('display modes: visitors open on the Current Project, which shows only the team’s cards', async () => {
+  sites.splice(0, sites.length, ...structuredClone(importedSites));
+  const team = getTeamSites();
+  assert.ok(team.length > 0 && team.length < sites.length);
+  assert.ok(team.every((site) => site.id.startsWith('site-team-')), 'only the team’s own cards');
+  await mount('/', false, null);
+  assert.equal(modeButton('Current Project').getAttribute('aria-pressed'), 'true');
+  assert.equal(modeButton('Future Vision').getAttribute('aria-pressed'), 'false');
+  assert.match($('.hb-mapfirst__count').textContent, new RegExp(`${team.length} Cards`));
+  assert.equal(Number($('.hb-stats__value').textContent), team.length);
+  await click($('header nav a[href="/explore"]'));
+  assert.match($('main').textContent, new RegExp(`${team.length} Cards`, 'i'));
+  const shown = all('main .hb-grid .hb-card__link').map((link) => link.getAttribute('href'));
+  assert.ok(shown.length > 0);
+  const teamHrefs = new Set(team.map((site) => site.href));
+  assert.deepEqual(shown.filter((href) => !teamHrefs.has(href)), [], 'no archive card leaks into the Current Project');
+});
+
+test('display modes: switching to Future Vision and back changes every view without a reload', async () => {
+  sites.splice(0, sites.length, ...structuredClone(importedSites));
+  const team = getTeamSites();
+  await mount('/', false, null);
+  for (let round = 0; round < 3; round += 1) {
+    await click(modeButton('Future Vision'));
+    assert.equal(modeButton('Future Vision').getAttribute('aria-pressed'), 'true');
+    assert.match($('.hb-mapfirst__count').textContent, new RegExp(`${sites.length} Cards`));
+    assert.match($('.hb-mapfirst__lede').textContent, new RegExp(`All ${sites.length} cards`));
+    await click(modeButton('Current Project'));
+    assert.match($('.hb-mapfirst__count').textContent, new RegExp(`${team.length} Cards`));
+  }
+  await click(modeButton('Future Vision'));
+  await click($('header nav a[href="/explore"]'));
+  assert.equal(modeButton('Future Vision').getAttribute('aria-pressed'), 'true', 'the mode survives navigation');
+  assert.match($('main').textContent, new RegExp(`${sites.length} Cards`, 'i'));
+  assert.equal(sites.length, importedSites.length, 'switching never changes the archive');
+});
+
+test('display modes: a direct link to an archive card still opens it in the Current Project', async () => {
+  sites.splice(0, sites.length, ...structuredClone(importedSites));
+  await mount('/sites/hatra', false, null);
+  assert.equal($('h1').textContent, 'Hatra');
+  assert.equal(modeButton('Current Project').getAttribute('aria-pressed'), 'true');
+});
+
+test('landing page: one screen with the map and its panel; the sections moved to their own pages', async () => {
+  sites.splice(0, sites.length, ...structuredClone(importedSites));
+  await mount('/', false, null);
+  assert.equal(document.documentElement.dataset.view, 'landing', 'only Home locks page scrolling');
+  assert.equal(all('main > *').filter((child) => child.tagName !== 'STYLE').length, 1, 'the map section is all the page holds');
+  for (const removed of ['#archive', '#draw', '.hb-types', '.hb-about-home']) assert.equal($(`main ${removed}`), null, removed);
+  for (const href of ['/explore', '/decks', '/map', '/about', '/methodology', '/contact']) {
+    assert.ok($(`.hb-mapfirst__panel a[href="${href}"]`), `panel links to ${href}`);
+  }
+  await click($('header nav a[href="/about"]'));
+  assert.equal(document.documentElement.dataset.view, undefined, 'other pages scroll normally');
+});
+
 test('Map page uses the same map-first layout, with every control in the right panel', async () => {
   sites.splice(0, sites.length, ...structuredClone(importedSites));
   await mount('/map?region=nineveh');
@@ -642,8 +704,8 @@ test('selected site regression: Home → Explore card → Site Details → gover
   assert.equal(all('.hb-grid > li').length, realSites.length);
 });
 
-test('Home draw uses normalized records and opens Site Details', async () => {
-  await mount();
+test('Cards draw uses normalized records and opens Site Details', async () => {
+  await mount('/explore');
   await click(button('Draw a card'));
   assert.ok($('.hb-flip.is-flipped .hb-card'));
   await click(button('Draw another card'));
@@ -651,14 +713,14 @@ test('Home draw uses normalized records and opens Site Details', async () => {
   assert.equal($('h1').textContent, 'Hatra');
 });
 
-test('Home and Decks share an approved-only draw history and rotate after exhaustion', async () => {
+test('Cards and Decks share an approved-only draw history and rotate after exhaustion', async () => {
   const records = normalizeSites([
     { id: 'draw-a', name: 'Draw A', governorate: 'Erbil', status: 'approved' },
     { id: 'draw-b', name: 'Draw B', governorate: 'Erbil', status: 'approved' },
     { id: 'draw-draft', name: 'Draw Draft', governorate: 'Erbil', status: 'needs-review' },
   ]);
   sites.splice(0, sites.length, ...records);
-  await mount();
+  await mount('/explore');
   await click(button('Draw a card'));
   const first = $('.hb-flip.is-flipped .hb-card__link').getAttribute('href');
   assert.ok(['/sites/draw-a', '/sites/draw-b'].includes(first));

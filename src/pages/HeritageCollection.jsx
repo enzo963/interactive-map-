@@ -6,7 +6,7 @@ import CardGrid from '../components/common/CardGrid';
 import StatePanel from '../components/common/StatePanel';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 import useSiteFilters from '../hooks/useSiteFilters';
-import { getAllSites } from '../services/siteService';
+import { useSites } from '../display/DisplayModeContext';
 import { isApprovedSite, hasVerifiedModel } from '../utils/modelResources';
 import { searchSites } from '../utils/search';
 import '../styles/collections.css';
@@ -17,12 +17,13 @@ export default function HeritageCollection({ kind = 'unesco' }) {
   const title = digital ? t('3D Heritage Collection') : t('UNESCO World Heritage Collection');
   useDocumentTitle(`${title} — History in Cards`);
   const { filters, setFilters } = useSiteFilters();
+  const pool = useSites();
   const sites = useMemo(
     () =>
-      getAllSites().filter((site) =>
+      pool.filter((site) =>
         digital ? hasVerifiedModel(site) : isApprovedSite(site) && site.isUnesco === true,
       ),
-    [digital],
+    [pool, digital],
   );
   const results = searchSites(sites, filters.q, { includeMetadata: true });
   const governorates = new Set(sites.map((site) => site.governorate)).size;

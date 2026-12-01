@@ -1,5 +1,7 @@
 import { lazy, Suspense, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import useHeaderHeight from '../../hooks/useHeaderHeight';
+import usePrefersReducedMotion from '../../hooks/usePrefersReducedMotion';
+import { useDisplayMode } from '../../display/DisplayModeContext';
 import CardBack from '../cards/CardBack';
 import FlipCard from '../cards/FlipCard';
 import HeritageCard from '../cards/HeritageCard';
@@ -20,6 +22,13 @@ import { t, tn } from '../../i18n';
 
 const MapCanvas = lazy(() => import('../map/MapCanvas'));
 
+// The footer is hidden on the single-screen home page; these keep its project pages one click away.
+const MORE_LINKS = [
+  { label: 'About us', href: '/about' },
+  { label: 'Methodology & Sources', href: '/methodology' },
+  { label: 'Contact & Contribution', href: '/contact' },
+];
+
 
 /**
  * The landing page's first screen: the archive map fills the window and a control panel on the right
@@ -38,6 +47,25 @@ export default function HomeMap({ sites, stats }) {
     setSelected(null);
     setDraws([]);
   }
+  // A display-mode switch changes the collection: keep the chosen governorate and card only if they are
+  // still part of it.
+  const { mode } = useDisplayMode();
+  const [previousSites, setPreviousSites] = useState(sites);
+  if (previousSites !== sites) {
+    setPreviousSites(sites);
+    if (selected && !sites.includes(selected)) setSelected(null);
+    if (focusKey && !sites.some((site) => getGovernorateKey(site.governorate) === focusKey)) setFocusKey(null);
+    setDraws([]);
+  }
+  const reducedMotion = usePrefersReducedMotion();
+  const mapPane = useRef(null);
+  const firstMode = useRef(mode);
+  useEffect(() => {
+    if (firstMode.current === mode) return;
+    firstMode.current = mode;
+    if (reducedMotion) return;
+    mapPane.current?.animate?.([{ opacity: 0.45 }, { opacity: 1 }], { duration: 320, easing: 'ease-out' });
+  }, [mode, reducedMotion]);
   const selectedHeading = useRef(null);
   const previewHeading = useRef(null);
 
@@ -82,7 +110,7 @@ export default function HomeMap({ sites, stats }) {
   };
   return (
     <section className="hb-mapfirst hb-mapfirst--home" aria-labelledby="hero-title">
-      <div className="hb-mapfirst__map">
+      <div className="hb-mapfirst__map" ref={mapPane}>
         <Suspense fallback={<div className="hb-mapfirst__map-loading" role="status">{t('Loading page')}</div>}>
           <MapCanvas
             allSites={sites}
@@ -92,30 +120,41 @@ export default function HomeMap({ sites, stats }) {
             onSelect={select}
             onSelectRegion={focusRegion}
             size="fill"
-            caption={t('{n} of {total} cards shown as pins at verified positions; the others are listed without a pin. Select a pin to see its card.', { n: plotted, total: visible.length })}
+            caption={t('{n} of {total} cards shown as pins, at the site itself or where our team recorded it; the others have no reliable position yet. Select a pin to see its card.', { n: plotted, total: visible.length })}
           />
         </Suspense>
       </div>
 
       <aside className="hb-mapfirst__panel" aria-label={t('Map controls')}>
         <header className="hb-mapfirst__intro">
-          <p className="hb-eyebrow">{t('Digital Heritage Archive')}</p>
+          <p className="hb-mapfirst__eyebrow" data-mode={mode}>
+            <span className="hb-mapfirst__dot" aria-hidden="true" />
+            {t(mode === 'future' ? 'Future Vision' : 'Current Project')}
+          </p>
           <h1 id="hero-title" className="hb-mapfirst__title">{t('Discover history, one card at a time.')}</h1>
-          <p className="hb-mapfirst__lede">{t('Every pin is a heritage card from Iraq’s archaeological, architectural and cultural record.')}</p>
+          <p className="hb-mapfirst__lede" key={mode}>
+            {mode === 'future'
+              ? t('All {n} cards in the archive: a preview of the platform at full scale.', { n: sites.length })
+              : t('The {n} places and objects our team has documented in 3D so far.', { n: sites.length })}
+          </p>
         </header>
+
+        <ArchiveStats stats={stats} />
 
         <div className="hb-mapfirst__regions">
           <div className="hb-mapfirst__regionbar">
-            <h2 className="hb-mapfirst__h2">{t('Governorates')}</h2>
-            <button type="button" className="hb-mapfirst__region hb-mapfirst__region--all" aria-pressed={!focusKey}
-              onClick={() => focusRegion(null)}>
-              <span>{t('All of Iraq')}</span>
-            </button>
+            <h2 className="hb-mapfirst__h2">{t('Regions')}</h2>
+            <p className="hb-mapfirst__count" role="status">
+              {query.trim() ? tn('{n} card matches', '{n} cards match', matches.length) : cardsLabel(sites.length)}
+            </p>
           </div>
-          <p className="hb-mapfirst__count" role="status">
-            {query.trim() ? tn('{n} card matches', '{n} cards match', matches.length) : cardsLabel(sites.length)}
-          </p>
           <ul className="hb-mapfirst__regionlist">
+            <li>
+              <button type="button" className="hb-mapfirst__region hb-mapfirst__region--all" aria-pressed={!focusKey}
+                onClick={() => focusRegion(null)}>
+                <span>{t('All places')}</span><span className="hb-mapfirst__n">{matches.length}</span>
+              </button>
+            </li>
             {regions.map((item) => (
               <li key={item.id}>
                 <button type="button" className="hb-mapfirst__region" aria-pressed={focusKey === item.id}
@@ -127,8 +166,6 @@ export default function HomeMap({ sites, stats }) {
           </ul>
           {region && <SmartLink href={region.href} className="hb-link">{t('Open the {name} deck', { name: t(region.name) })}</SmartLink>}
         </div>
-
-        <ArchiveStats stats={stats} />
 
         <section className="hb-mapfirst__preview" aria-labelledby="home-preview-title">
           <h2 id="home-preview-title" className="hb-mapfirst__preview-title" ref={previewHeading} tabIndex={-1}>
@@ -144,7 +181,7 @@ export default function HomeMap({ sites, stats }) {
                     front={drawn && <HeritageCard site={drawn} headingLevel={3} priority />}
                     back={(
                       <>
-                        <CardBack variant={region?.back} label={t(region?.name ?? 'All of Iraq')} />
+                        <CardBack variant={region?.back} label={t(region?.name ?? 'All places')} />
                         {!drawn && <button type="button" className="hb-mapfirst__reveal"
                           aria-label={t('Draw a card')} onClick={reveal} />}
                       </>
@@ -173,17 +210,24 @@ export default function HomeMap({ sites, stats }) {
                 )}
               </div>
             </div>
-          ) : sites.length > 0 && (
+          ) : sites.length > 0 ? (
             <StatePanel kind="no-results" title={t('No cards match these filters')} headingLevel={3} compact />
+          ) : (
+            <StatePanel title={t('No heritage cards yet')} headingLevel={3} compact
+              description={t('The archive is currently empty. Site records will appear after research and review; the map and collections remain available to explore.')} />
           )}
         </section>
 
         <div className="hb-mapfirst__actions hb-hero__actions">
           <SmartLink href="/explore" className="hb-btn hb-btn--ink">{t('Explore Cards')}</SmartLink>
-          <a href="#draw" className="hb-btn">{t('Draw a Card')}</a>
+          <SmartLink href="/decks" className="hb-btn">{t('Browse decks')}</SmartLink>
           <SmartLink href="/map" className="hb-link">{t('Full map with filters')}</SmartLink>
         </div>
-        <a href="#archive" className="hb-mapfirst__more">{t('More from the archive')} <span aria-hidden="true">↓</span></a>
+        <nav className="hb-mapfirst__more" aria-label={t('About the project')}>
+          <ul>
+            {MORE_LINKS.map((item) => <li key={item.href}><SmartLink href={item.href}>{t(item.label)}</SmartLink></li>)}
+          </ul>
+        </nav>
       </aside>
     </section>
   );

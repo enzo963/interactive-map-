@@ -13,6 +13,7 @@ import NotFound from './NotFound';
 import StatePanel from '../components/common/StatePanel';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 import { getAllSites } from '../services/siteService';
+import { useSites } from '../display/DisplayModeContext';
 import { getDecksForSite } from '../utils/decks';
 import ShareSite from '../components/site/ShareSite';
 import { getRelatedSiteMatches } from '../utils/related';
@@ -142,8 +143,11 @@ function MapPositionNote({ site }) {
 
 export default function SiteDetails({ params }) {
   const { resultsHref } = useLocation();
-  const sites = useMemo(() => getAllSites(), []);
-  const site = useMemo(() => sites.find((s) => s.slug === params.slug) ?? null, [sites, params.slug]);
+  // A card's own page resolves from the whole archive, so a direct link works in either display mode;
+  // the related and nearby cards follow the active mode.
+  const archive = getAllSites();
+  const sites = useSites();
+  const site = useMemo(() => archive.find((s) => s.slug === params.slug) ?? null, [archive, params.slug]);
   const related = useMemo(() => (site ? getRelatedSiteMatches(site, sites, 4) : []), [site, sites]);
   const neighbours = useMemo(
     () => (site ? sites.filter((s) => s.id !== site.id && getGovernorateKey(s.governorate) === getGovernorateKey(site.governorate)) : []),
@@ -192,7 +196,7 @@ export default function SiteDetails({ params }) {
     {
       title: t('Status and verification'),
       rows: [
-        [t('Heritage status'), known(site.heritageStatus) && <LinkedRecordText text={t(site.heritageStatus)} sites={sites} />],
+        [t('Heritage status'), known(site.heritageStatus) && <LinkedRecordText text={t(site.heritageStatus)} sites={archive} />],
         [t('Preservation'), `${t(preservationLabel(site.preservation?.verified ? site.preservation.state : site.preservation?.reportedState))} · ${site.preservation?.verified ? t('Source-backed assessment') : t('Unverified')}`],
         [t('UNESCO status'), t(known(site.unescoStatus)) || (site.isUnesco ? t('Yes') : '')],
         [t('Verification'), VERIFICATION_LABELS[site.verificationStatus] ? t(VERIFICATION_LABELS[site.verificationStatus]) : t(known(site.verificationStatus))],
@@ -228,7 +232,7 @@ export default function SiteDetails({ params }) {
     hasDocumentation && {
       id: 'documentation',
       title: t('Digital documentation'),
-      body: <Documentation types={site.ourWorkTypes} note={site.ourWorkNote} meta={site.documentationMeta} assets={site.digitalAssets} />,
+      body: <Documentation types={site.ourWorkTypes} note={site.ourWorkNote} meta={site.documentationMeta} assets={site.digitalAssets} teamModels={site.teamModelCount ?? 0} />,
     },
     { id: 'sources', title: t('Sources and references'), body: site.sources.length > 0 ? <Sources items={site.sources} /> : <StatePanel kind="unavailable" title={t('References unavailable')} description={t('No source references have been added to this record yet.')} headingLevel={3} compact /> },
     hasCredits && {

@@ -112,7 +112,7 @@ export default function MapCanvas({
 
   // Create the map once.
   useEffect(() => {
-    const map = L.map(containerRef.current, { minZoom: 5, maxZoom: 18, zoomSnap: 0.5 });
+    const map = L.map(containerRef.current, { minZoom: 3, maxZoom: 18, zoomSnap: 0.5 });
     L.tileLayer(TILE_URL, { attribution: ATTRIBUTION, maxZoom: 19 }).addTo(map);
 
     const clusters = createPinGroup(clustered).addTo(map);
