@@ -1,5 +1,5 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
-import { getAllSites } from '../../services/siteService';
+import { useSites } from '../../display/DisplayModeContext';
 import { getSearchSuggestions } from '../../utils/searchSuggestions';
 import { t } from '../../i18n';
 import '../../styles/search-autocomplete.css';
@@ -15,7 +15,9 @@ export default function SearchAutocomplete({ value, onChange, suggestions = true
   const [focused, setFocused] = useState(false);
   const [dismissed, setDismissed] = useState(false);
   const [active, setActive] = useState(-1);
-  const matches = useMemo(() => suggestions ? getSearchSuggestions(sites || getAllSites(), value) : [], [sites, suggestions, value]);
+  const modeSites = useSites();
+  const pool = sites || modeSites;
+  const matches = useMemo(() => suggestions ? getSearchSuggestions(pool, value) : [], [pool, suggestions, value]);
   const expanded = focused && !dismissed && matches.length > 0;
   const activeIndex = active < matches.length ? active : -1;
   useEffect(() => {

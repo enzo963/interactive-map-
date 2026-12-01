@@ -1,7 +1,7 @@
 {
   "checkedAt": "2026-11-13",
-  "checked": 286,
-  "flagged": 55,
+  "checked": 350,
+  "flagged": 119,
   "records": {
     "site-erbil-erbil-citadel": {
       "precision": "site",
@@ -1831,6 +1831,555 @@
       "source": "wikidata:Q2626532",
       "flags": [],
       "decision": null
+    },
+    "site-team-al-tahira-catholic-church-interior-during-restoration": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-al-tahira-catholic-church-after-reconsecration": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-main-altar-of-al-tahira-catholic-church": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-side-altar-of-al-tahira-catholic-church": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-carved-cross-panel-hanaya-al-tahira-catholic-church": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-al-tahira-catholic-church-simplified-exterior-model": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-al-tahira-syriac-orthodox-church-interior": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-al-tahira-syriac-orthodox-church-back-yard": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-tahdhib-school-carved-main-entrance": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church"
+      ],
+      "decision": "keep"
+    },
+    "site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-carved-marble-candle-panel-al-tahira-orthodox-church": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-defaced-syriac-inscription-al-tahira-orthodox-church": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-armenian-orthodox-church-hosh-al-bay-a,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-armenian-orthodox-church-hosh-al-bay-a": {
+      "precision": "recorded-at",
+      "source": "mesopotamiaheritage:al-tahira-syriac-catholic (the Hosh al-Bay’a church complex)",
+      "flags": [
+        "shares-point:site-nineveh-al-tahira-syriac-catholic-mosul,site-team-al-tahira-catholic-church-after-reconsecration,site-team-al-tahira-catholic-church-interior-during-restoration,site-team-al-tahira-catholic-church-simplified-exterior-model,site-team-al-tahira-syriac-orthodox-church-back-yard,site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school,site-team-al-tahira-syriac-orthodox-church-interior,site-team-carved-cross-panel-hanaya-al-tahira-catholic-church,site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church,site-team-carved-marble-candle-panel-al-tahira-orthodox-church,site-team-defaced-syriac-inscription-al-tahira-orthodox-church,site-team-main-altar-of-al-tahira-catholic-church,site-team-side-altar-of-al-tahira-catholic-church,site-team-tahdhib-school-carved-main-entrance"
+      ],
+      "decision": "keep"
+    },
+    "site-team-rebuilt-house-no-79-old-city-of-mosul": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Great_Mosque_of_al-Nuri,_Mosul (centre of the Old City; the house itself is not located)",
+      "flags": [
+        "shares-point:site-team-burned-iwan-relief-in-a-mosul-courtyard-house,site-team-carved-marble-blocks-in-an-old-city-alley-mosul,site-team-carved-marble-door-frame-in-a-destroyed-mosul-house,site-team-collapsed-house-entrance-old-city-of-mosul,site-team-eroded-marble-wall-of-a-mosul-church,site-team-war-damaged-room-of-a-traditional-mosul-house"
+      ],
+      "decision": "keep"
+    },
+    "site-team-burned-iwan-relief-in-a-mosul-courtyard-house": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Great_Mosque_of_al-Nuri,_Mosul (centre of the Old City; the house itself is not located)",
+      "flags": [
+        "shares-point:site-team-carved-marble-blocks-in-an-old-city-alley-mosul,site-team-carved-marble-door-frame-in-a-destroyed-mosul-house,site-team-collapsed-house-entrance-old-city-of-mosul,site-team-eroded-marble-wall-of-a-mosul-church,site-team-rebuilt-house-no-79-old-city-of-mosul,site-team-war-damaged-room-of-a-traditional-mosul-house"
+      ],
+      "decision": "keep"
+    },
+    "site-team-war-damaged-room-of-a-traditional-mosul-house": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Great_Mosque_of_al-Nuri,_Mosul (centre of the Old City; the house itself is not located)",
+      "flags": [
+        "shares-point:site-team-burned-iwan-relief-in-a-mosul-courtyard-house,site-team-carved-marble-blocks-in-an-old-city-alley-mosul,site-team-carved-marble-door-frame-in-a-destroyed-mosul-house,site-team-collapsed-house-entrance-old-city-of-mosul,site-team-eroded-marble-wall-of-a-mosul-church,site-team-rebuilt-house-no-79-old-city-of-mosul"
+      ],
+      "decision": "keep"
+    },
+    "site-team-collapsed-house-entrance-old-city-of-mosul": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Great_Mosque_of_al-Nuri,_Mosul (centre of the Old City; the house itself is not located)",
+      "flags": [
+        "shares-point:site-team-burned-iwan-relief-in-a-mosul-courtyard-house,site-team-carved-marble-blocks-in-an-old-city-alley-mosul,site-team-carved-marble-door-frame-in-a-destroyed-mosul-house,site-team-eroded-marble-wall-of-a-mosul-church,site-team-rebuilt-house-no-79-old-city-of-mosul,site-team-war-damaged-room-of-a-traditional-mosul-house"
+      ],
+      "decision": "keep"
+    },
+    "site-team-eroded-marble-wall-of-a-mosul-church": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Great_Mosque_of_al-Nuri,_Mosul (centre of the Old City; the house itself is not located)",
+      "flags": [
+        "shares-point:site-team-burned-iwan-relief-in-a-mosul-courtyard-house,site-team-carved-marble-blocks-in-an-old-city-alley-mosul,site-team-carved-marble-door-frame-in-a-destroyed-mosul-house,site-team-collapsed-house-entrance-old-city-of-mosul,site-team-rebuilt-house-no-79-old-city-of-mosul,site-team-war-damaged-room-of-a-traditional-mosul-house"
+      ],
+      "decision": "keep"
+    },
+    "site-team-carved-marble-blocks-in-an-old-city-alley-mosul": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Great_Mosque_of_al-Nuri,_Mosul (centre of the Old City; the house itself is not located)",
+      "flags": [
+        "shares-point:site-team-burned-iwan-relief-in-a-mosul-courtyard-house,site-team-carved-marble-door-frame-in-a-destroyed-mosul-house,site-team-collapsed-house-entrance-old-city-of-mosul,site-team-eroded-marble-wall-of-a-mosul-church,site-team-rebuilt-house-no-79-old-city-of-mosul,site-team-war-damaged-room-of-a-traditional-mosul-house"
+      ],
+      "decision": "keep"
+    },
+    "site-team-carved-marble-door-frame-in-a-destroyed-mosul-house": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Great_Mosque_of_al-Nuri,_Mosul (centre of the Old City; the house itself is not located)",
+      "flags": [
+        "shares-point:site-team-burned-iwan-relief-in-a-mosul-courtyard-house,site-team-carved-marble-blocks-in-an-old-city-alley-mosul,site-team-collapsed-house-entrance-old-city-of-mosul,site-team-eroded-marble-wall-of-a-mosul-church,site-team-rebuilt-house-no-79-old-city-of-mosul,site-team-war-damaged-room-of-a-traditional-mosul-house"
+      ],
+      "decision": "keep"
+    },
+    "site-team-st-paul-s-monastery-the-cloister": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-st-paul-s-monastery-the-cloister-photogrammetry-only": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-st-paul-s-monastery-the-courtyard": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-st-paul-s-monastery-the-entrance": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-moss-covered-epitaphs-st-paul-s-monastery-i": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-moss-covered-epitaphs-st-paul-s-monastery-ii": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-overgrown-epitaphs-st-paul-s-monastery": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-weathered-epitaphs-st-paul-s-monastery": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll"
+      ],
+      "decision": "keep"
+    },
+    "site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-bronze-age-wooden-cup-from-wusterwitz": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-medieval-iron-sword-from-dreetz": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-bronze-age-skull-with-a-trepanation": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-mesolithic-birch-bark-box-from-friesack": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-mesolithic-willow-bast-fishing-net-from-friesack": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-neolithic-linear-pottery-bowl": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-slavic-period-pottery-vessel": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-aurochs-skeleton-from-potsdam-schlaatz": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-bronze-age-container-from-the-werbellinsee-hoard": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-familie-family-sculpture-by-anja-glaser": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll": {
+      "precision": "recorded-at",
+      "source": "structurae:saint-paul-monastery (Paulikloster, home of the Brandenburg State Archaeological Museum)",
+      "flags": [
+        "outside-iraq",
+        "shares-point:site-team-aurochs-skeleton-from-potsdam-schlaatz,site-team-bronze-age-container-from-the-werbellinsee-hoard,site-team-bronze-age-skull-with-a-trepanation,site-team-bronze-age-wooden-cup-from-wusterwitz,site-team-familie-family-sculpture-by-anja-glaser,site-team-medieval-iron-sword-from-dreetz,site-team-mesolithic-birch-bark-box-from-friesack,site-team-mesolithic-willow-bast-fishing-net-from-friesack,site-team-moss-covered-epitaphs-st-paul-s-monastery-i,site-team-moss-covered-epitaphs-st-paul-s-monastery-ii,site-team-neolithic-linear-pottery-bowl,site-team-overgrown-epitaphs-st-paul-s-monastery,site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church,site-team-slavic-period-pottery-vessel,site-team-st-paul-s-monastery-the-cloister,site-team-st-paul-s-monastery-the-cloister-photogrammetry-only,site-team-st-paul-s-monastery-the-courtyard,site-team-st-paul-s-monastery-the-entrance,site-team-weathered-epitaphs-st-paul-s-monastery"
+      ],
+      "decision": "keep"
+    },
+    "site-team-foundations-of-the-ishtar-gate-babylon": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Babylon",
+      "flags": [
+        "nearest-capital-in-other-governorate"
+      ],
+      "decision": "keep"
+    },
+    "site-team-british-brodie-helmet-contemporary-hilla-museum": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Hillah (city; the museum’s own position is not recorded)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-royal-era-iraqi-traffic-police-helmet"
+      ],
+      "decision": "keep"
+    },
+    "site-team-royal-era-iraqi-traffic-police-helmet": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Hillah (city; the museum’s own position is not recorded)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-british-brodie-helmet-contemporary-hilla-museum"
+      ],
+      "decision": "keep"
+    },
+    "site-team-abbasid-marble-column-capital-iraq-museum": {
+      "precision": "recorded-at",
+      "source": "wikidata:Q521251",
+      "flags": [
+        "shares-point:site-baghdad-iraq-museum,site-team-headless-statue-of-the-god-ashur-bel-from-hatra,site-team-original-mihrab-of-the-al-nuri-mosque,site-team-stucco-qibla-wall-panel-from-the-al-nuri-mosque,site-team-terracotta-lion-from-eshnunna"
+      ],
+      "decision": "keep"
+    },
+    "site-team-stucco-qibla-wall-panel-from-the-al-nuri-mosque": {
+      "precision": "recorded-at",
+      "source": "wikidata:Q521251",
+      "flags": [
+        "shares-point:site-baghdad-iraq-museum,site-team-abbasid-marble-column-capital-iraq-museum,site-team-headless-statue-of-the-god-ashur-bel-from-hatra,site-team-original-mihrab-of-the-al-nuri-mosque,site-team-terracotta-lion-from-eshnunna"
+      ],
+      "decision": "keep"
+    },
+    "site-team-original-mihrab-of-the-al-nuri-mosque": {
+      "precision": "recorded-at",
+      "source": "wikidata:Q521251",
+      "flags": [
+        "shares-point:site-baghdad-iraq-museum,site-team-abbasid-marble-column-capital-iraq-museum,site-team-headless-statue-of-the-god-ashur-bel-from-hatra,site-team-stucco-qibla-wall-panel-from-the-al-nuri-mosque,site-team-terracotta-lion-from-eshnunna"
+      ],
+      "decision": "keep"
+    },
+    "site-team-terracotta-lion-from-eshnunna": {
+      "precision": "recorded-at",
+      "source": "wikidata:Q521251",
+      "flags": [
+        "shares-point:site-baghdad-iraq-museum,site-team-abbasid-marble-column-capital-iraq-museum,site-team-headless-statue-of-the-god-ashur-bel-from-hatra,site-team-original-mihrab-of-the-al-nuri-mosque,site-team-stucco-qibla-wall-panel-from-the-al-nuri-mosque"
+      ],
+      "decision": "keep"
+    },
+    "site-team-headless-statue-of-the-god-ashur-bel-from-hatra": {
+      "precision": "recorded-at",
+      "source": "wikidata:Q521251",
+      "flags": [
+        "shares-point:site-baghdad-iraq-museum,site-team-abbasid-marble-column-capital-iraq-museum,site-team-original-mihrab-of-the-al-nuri-mosque,site-team-stucco-qibla-wall-panel-from-the-al-nuri-mosque,site-team-terracotta-lion-from-eshnunna"
+      ],
+      "decision": "keep"
+    },
+    "site-team-mudhif-reed-guest-house-interior": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Al-Chibayish (town)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-abandoned-mudhif,site-team-al-chibayish-marshes-drone-survey,site-team-chibayish-martyrs-monument-and-marshes,site-team-damaged-mudhif-exterior,site-team-damaged-mudhif-interior,site-team-mudhif-test-model,site-team-summer-mudhif-interior,site-team-traditional-marsh-boats-on-a-canal-chibayish,site-team-water-buffalo-skulls-from-the-chibayish-marshes"
+      ],
+      "decision": "keep"
+    },
+    "site-team-summer-mudhif-interior": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Al-Chibayish (town)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-abandoned-mudhif,site-team-al-chibayish-marshes-drone-survey,site-team-chibayish-martyrs-monument-and-marshes,site-team-damaged-mudhif-exterior,site-team-damaged-mudhif-interior,site-team-mudhif-reed-guest-house-interior,site-team-mudhif-test-model,site-team-traditional-marsh-boats-on-a-canal-chibayish,site-team-water-buffalo-skulls-from-the-chibayish-marshes"
+      ],
+      "decision": "keep"
+    },
+    "site-team-damaged-mudhif-interior": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Al-Chibayish (town)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-abandoned-mudhif,site-team-al-chibayish-marshes-drone-survey,site-team-chibayish-martyrs-monument-and-marshes,site-team-damaged-mudhif-exterior,site-team-mudhif-reed-guest-house-interior,site-team-mudhif-test-model,site-team-summer-mudhif-interior,site-team-traditional-marsh-boats-on-a-canal-chibayish,site-team-water-buffalo-skulls-from-the-chibayish-marshes"
+      ],
+      "decision": "keep"
+    },
+    "site-team-damaged-mudhif-exterior": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Al-Chibayish (town)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-abandoned-mudhif,site-team-al-chibayish-marshes-drone-survey,site-team-chibayish-martyrs-monument-and-marshes,site-team-damaged-mudhif-interior,site-team-mudhif-reed-guest-house-interior,site-team-mudhif-test-model,site-team-summer-mudhif-interior,site-team-traditional-marsh-boats-on-a-canal-chibayish,site-team-water-buffalo-skulls-from-the-chibayish-marshes"
+      ],
+      "decision": "keep"
+    },
+    "site-team-abandoned-mudhif": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Al-Chibayish (town)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-al-chibayish-marshes-drone-survey,site-team-chibayish-martyrs-monument-and-marshes,site-team-damaged-mudhif-exterior,site-team-damaged-mudhif-interior,site-team-mudhif-reed-guest-house-interior,site-team-mudhif-test-model,site-team-summer-mudhif-interior,site-team-traditional-marsh-boats-on-a-canal-chibayish,site-team-water-buffalo-skulls-from-the-chibayish-marshes"
+      ],
+      "decision": "keep"
+    },
+    "site-team-mudhif-test-model": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Al-Chibayish (town)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-abandoned-mudhif,site-team-al-chibayish-marshes-drone-survey,site-team-chibayish-martyrs-monument-and-marshes,site-team-damaged-mudhif-exterior,site-team-damaged-mudhif-interior,site-team-mudhif-reed-guest-house-interior,site-team-summer-mudhif-interior,site-team-traditional-marsh-boats-on-a-canal-chibayish,site-team-water-buffalo-skulls-from-the-chibayish-marshes"
+      ],
+      "decision": "keep"
+    },
+    "site-team-water-buffalo-skulls-from-the-chibayish-marshes": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Al-Chibayish (town)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-abandoned-mudhif,site-team-al-chibayish-marshes-drone-survey,site-team-chibayish-martyrs-monument-and-marshes,site-team-damaged-mudhif-exterior,site-team-damaged-mudhif-interior,site-team-mudhif-reed-guest-house-interior,site-team-mudhif-test-model,site-team-summer-mudhif-interior,site-team-traditional-marsh-boats-on-a-canal-chibayish"
+      ],
+      "decision": "keep"
+    },
+    "site-team-traditional-marsh-boats-on-a-canal-chibayish": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Al-Chibayish (town)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-abandoned-mudhif,site-team-al-chibayish-marshes-drone-survey,site-team-chibayish-martyrs-monument-and-marshes,site-team-damaged-mudhif-exterior,site-team-damaged-mudhif-interior,site-team-mudhif-reed-guest-house-interior,site-team-mudhif-test-model,site-team-summer-mudhif-interior,site-team-water-buffalo-skulls-from-the-chibayish-marshes"
+      ],
+      "decision": "keep"
+    },
+    "site-team-al-chibayish-marshes-drone-survey": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Al-Chibayish (town)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-abandoned-mudhif,site-team-chibayish-martyrs-monument-and-marshes,site-team-damaged-mudhif-exterior,site-team-damaged-mudhif-interior,site-team-mudhif-reed-guest-house-interior,site-team-mudhif-test-model,site-team-summer-mudhif-interior,site-team-traditional-marsh-boats-on-a-canal-chibayish,site-team-water-buffalo-skulls-from-the-chibayish-marshes"
+      ],
+      "decision": "keep"
+    },
+    "site-team-chibayish-martyrs-monument-and-marshes": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Al-Chibayish (town)",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-abandoned-mudhif,site-team-al-chibayish-marshes-drone-survey,site-team-damaged-mudhif-exterior,site-team-damaged-mudhif-interior,site-team-mudhif-reed-guest-house-interior,site-team-mudhif-test-model,site-team-summer-mudhif-interior,site-team-traditional-marsh-boats-on-a-canal-chibayish,site-team-water-buffalo-skulls-from-the-chibayish-marshes"
+      ],
+      "decision": "keep"
+    },
+    "site-team-eanna-ziggurat-uruk": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Uruk",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-eanna-ziggurat-uruk-detail,site-team-ruins-of-uruk-detail,site-team-seleucid-temple-at-uruk-areykal,site-team-seleucid-temple-at-uruk-detail"
+      ],
+      "decision": "keep"
+    },
+    "site-team-eanna-ziggurat-uruk-detail": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Uruk",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-eanna-ziggurat-uruk,site-team-ruins-of-uruk-detail,site-team-seleucid-temple-at-uruk-areykal,site-team-seleucid-temple-at-uruk-detail"
+      ],
+      "decision": "keep"
+    },
+    "site-team-seleucid-temple-at-uruk-areykal": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Uruk",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-eanna-ziggurat-uruk,site-team-eanna-ziggurat-uruk-detail,site-team-ruins-of-uruk-detail,site-team-seleucid-temple-at-uruk-detail"
+      ],
+      "decision": "keep"
+    },
+    "site-team-seleucid-temple-at-uruk-detail": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Uruk",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-eanna-ziggurat-uruk,site-team-eanna-ziggurat-uruk-detail,site-team-ruins-of-uruk-detail,site-team-seleucid-temple-at-uruk-areykal"
+      ],
+      "decision": "keep"
+    },
+    "site-team-ruins-of-uruk-detail": {
+      "precision": "recorded-at",
+      "source": "en.wikipedia:Uruk",
+      "flags": [
+        "nearest-capital-in-other-governorate",
+        "shares-point:site-team-eanna-ziggurat-uruk,site-team-eanna-ziggurat-uruk-detail,site-team-seleucid-temple-at-uruk-areykal,site-team-seleucid-temple-at-uruk-detail"
+      ],
+      "decision": "keep"
     }
   }
 }

@@ -1,7 +1,7 @@
 import { checkCardReadiness } from './cardReadiness';
 import { approvedCover } from './coverApproval';
 import { crediblePublishers } from './sourceCredibility';
-import { hasVerifiedPosition } from './mapPosition';
+import { mapPosition } from './mapPosition';
 import { getGovernorateKey } from '../data/governorates';
 
 /**
@@ -34,7 +34,8 @@ export const COVERAGE_RATES = [
 
 export const approvedGalleryImage = (image, siteId) => image?.license_status === 'verified'
   && image.publication_approval?.status === 'approved' && (!image.siteId || image.siteId === siteId);
-const hasCoordinates = hasVerifiedPosition;
+// A surveyed position of the site itself; a team card's place of recording is a pin but not survey coverage.
+const hasCoordinates = (record) => mapPosition(record) === 'verified';
 
 /**
  * records:    the archive (src/data/sites.json)
@@ -45,6 +46,9 @@ export function coverageByGovernorate(records, discovered = []) {
     key, name, discovered: 0, archived: 0, approved: 0, published: 0, image: 0, gallery: 0, coordinates: 0, multiSource: 0, review: 0,
   }));
   const byKey = Object.fromEntries(rows.map((row) => [row.key, row]));
+  // Records outside the nine surveyed governorates (the team's documentation in the south and in Germany):
+  // counted in the archive totals, never ranked as a governorate.
+  const outside = { key: 'outside', name: 'Outside the surveyed governorates', discovered: 0, archived: 0, approved: 0, published: 0, image: 0, gallery: 0, coordinates: 0, multiSource: 0, review: 0 };
   const seen = new Set();
   for (const candidate of [...records, ...discovered]) {
     const row = byKey[getGovernorateKey(candidate?.governorate)];
@@ -53,8 +57,7 @@ export function coverageByGovernorate(records, discovered = []) {
     row.discovered += 1;
   }
   for (const record of records) {
-    const row = byKey[getGovernorateKey(record.governorate)];
-    if (!row) continue;
+    const row = byKey[getGovernorateKey(record.governorate)] ?? outside;
     row.archived += 1;
     if (record.status === 'approved') row.approved += 1;
     if (['needs-review', 'draft'].includes(record.status)) row.review += 1;
@@ -76,9 +79,9 @@ export function coverageByGovernorate(records, discovered = []) {
     const min = Math.min(...rows.map((row) => row.rates[key]));
     return [key, rows.filter((row) => Math.abs(row.rates[key] - min) < 1e-9).map((row) => row.key)];
   }));
-  const totals = rows.reduce((sum, row) => {
+  const totals = [...rows, outside].reduce((sum, row) => {
     for (const key of ['discovered', 'archived', 'approved', 'published', 'image', 'gallery', 'coordinates', 'multiSource', 'review']) sum[key] += row[key];
     return sum;
   }, { discovered: 0, archived: 0, approved: 0, published: 0, image: 0, gallery: 0, coordinates: 0, multiSource: 0, review: 0 });
-  return { rows, totals, lagging: ranked[0].key, lowest };
+  return { rows, outside, totals, lagging: ranked[0].key, lowest };
 }

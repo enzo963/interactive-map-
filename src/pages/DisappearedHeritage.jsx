@@ -6,7 +6,7 @@ import SmartLink from '../components/common/SmartLink';
 import StatePanel from '../components/common/StatePanel';
 import { EvidenceReferences } from '../components/site/HeritageStory';
 import { useSearchParams } from '../router/RouterContext';
-import { getAllSites } from '../services/siteService';
+import { useSites } from '../display/DisplayModeContext';
 import { isDisappearedSite, preservationLabel, PRESERVATION_STATES } from '../utils/heritageExperience';
 import { searchSites } from '../utils/search';
 import useDocumentTitle from '../hooks/useDocumentTitle';
@@ -15,7 +15,8 @@ import '../styles/heritage-story.css';
 
 export default function DisappearedHeritage() {
   const [params, setParams] = useSearchParams();
-  const pool = useMemo(() => getAllSites().filter(isDisappearedSite), []);
+  const sites = useSites();
+  const pool = useMemo(() => sites.filter(isDisappearedSite), [sites]);
   const query = params.get('q') || '';
   const state = params.get('state') || '';
   const governorate = params.get('governorate') || '';

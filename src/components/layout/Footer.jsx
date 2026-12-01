@@ -13,7 +13,7 @@ export default function Footer() {
             {t('History in Cards')}
           </SmartLink>
           <p className="hb-footer__text">
-            {t('A growing digital archive of heritage sites in northern and central Iraq. Every site is a card; every card opens a record.')}
+            {t('A growing digital archive of Iraq’s heritage sites and of the places our team has documented in 3D, in Iraq and beyond. Every site is a card; every card opens a record.')}
           </p>
         </div>
 

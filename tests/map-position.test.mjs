@@ -29,6 +29,8 @@ test('a pin needs a point of the site itself with a recorded source', () => {
   assert.equal(mapPosition({ ...at, coordinates_precision: 'settlement', coordinates_source: 'wikidata:Q1' }), 'approximate');
   assert.equal(mapPosition({ ...at, coordinates_precision: 'approximate', coordinates_source: 'wikidata:Q1' }), 'approximate');
   assert.equal(mapPosition({ ...at }), 'approximate', 'unknown precision');
+  assert.equal(mapPosition({ ...at, coordinates_precision: 'recorded-at', coordinates_source: 'wikidata:Q1' }), 'recorded');
+  assert.equal(mapPosition({ ...at, coordinates_precision: 'recorded-at' }), 'approximate', 'a place of recording needs a source too');
 });
 
 test('cards without a safe position stay published and carry their status', () => {
@@ -36,7 +38,8 @@ test('cards without a safe position stay published and carry their status', () =
   assert.equal(sites.length, records.filter((record) => isVisibleCard(record)).length);
   const counts = sites.reduce((all, site) => ({ ...all, [site.mapPosition]: (all[site.mapPosition] ?? 0) + 1 }), {});
   assert.ok(counts.verified > 0 && counts.approximate > 0 && counts.none > 0, JSON.stringify(counts));
-  assert.equal(counts.verified + counts.approximate + counts.none, sites.length);
+  // `recorded`: a team card's place of recording (coordinates_precision "recorded-at"), drawn as a pin.
+  assert.equal(counts.verified + (counts.recorded ?? 0) + counts.approximate + counts.none, sites.length);
 });
 
 test('every flagged position was decided by a person, and downgrades are not pins', () => {

@@ -8,7 +8,7 @@ import useDocumentTitle from '../hooks/useDocumentTitle';
 import useSiteFilters from '../hooks/useSiteFilters';
 import { useNavigate } from '../router/RouterContext';
 import { CARD_TYPES, UNCLASSIFIED_TYPE } from '../data/cardTypes';
-import { getAllSites } from '../services/siteService';
+import { useSites } from '../display/DisplayModeContext';
 import { getDeckById } from '../utils/decks';
 import { cardsLabel, formatCount } from '../utils/archiveStats';
 import { deckThickness } from '../utils/groupDecks';
@@ -62,7 +62,7 @@ const DECK_KIND_LABEL = { governorate: 'Governorate Deck', special: 'Special Dec
 /** /decks/:deckId — also used for /3d-archive via the `deckId` prop. */
 export default function DeckPage({ params, deckId }) {
   const id = deckId ?? params.deckId;
-  const sites = useMemo(() => getAllSites(), []);
+  const sites = useSites();
   const deck = useMemo(() => getDeckById(sites, id), [sites, id]);
   const navigate = useNavigate();
   const { filters, setFilters } = useSiteFilters();

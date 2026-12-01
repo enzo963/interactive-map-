@@ -43,6 +43,66 @@ function normalize(resource, link, data) {
   };
 }
 
+/** Creator type of the project's own team: their resources are first-hand documentation (Our Work). */
+export const TEAM_CREATOR_TYPE = 'heritage-bridge';
+
+/** Groups for the team's models on the Our Work page, in display order. */
+export const TEAM_PLACES = [
+  ['mosul-old-city', 'Old City of Mosul'],
+  ['hosh-al-baya', 'Churches of the Hosh al-Bay’a, Mosul'],
+  ['uruk', 'Uruk (Warka)'],
+  ['babylon', 'Babylon'],
+  ['chibayish', 'Al-Chibayish Marshes'],
+  ['museum-objects', 'Objects in Iraqi museums'],
+  ['brandenburg', 'Workshop in Brandenburg an der Havel, Germany'],
+  ['studies', 'Studies and experiments'],
+];
+
+const isTeamResource = (resource, data) => data.creators?.[resource.creator]?.type === TEAM_CREATOR_TYPE;
+
+const thumbnailOf = (resource) => {
+  const thumb = resource.thumbnail;
+  if (!thumb || typeof thumb.url !== 'string' || !/^https:\/\/media\.sketchfab\.com\//.test(thumb.url)) return null;
+  return { url: thumb.url, width: Number(thumb.width) || 720, height: Number(thumb.height) || 405 };
+};
+
+/**
+ * Every 3D model the project's own team published, whether or not it is linked to a card.
+ * Each keeps the shape ModelViewer renders plus `place`, `thumbnail` and `siteIds`.
+ */
+export function teamDocumentation(data = catalog) {
+  const found = [];
+  for (const resource of Array.isArray(data?.resources) ? data.resources : []) {
+    if (!isTeamResource(resource, data)) continue;
+    const links = (resource.sites ?? []).filter((item) => item?.siteId && item.relation in RELATION_ORDER);
+    const normalized = normalize(resource, links[0] ?? { siteId: '', relation: 'site' }, data);
+    if (!normalized?.title || found.some((item) => item.url === normalized.url)) continue;
+    found.push({
+      ...normalized,
+      place: TEAM_PLACES.some(([key]) => key === resource.place) ? resource.place : 'studies',
+      thumbnail: thumbnailOf(resource),
+      siteIds: [...new Set(links.map((item) => item.siteId))],
+    });
+  }
+  return found;
+}
+
+/** IDs of the cards that the team's own models document. */
+export function teamDocumentedSiteIds(data = catalog) {
+  return new Set(teamDocumentation(data).flatMap((resource) => resource.siteIds));
+}
+
+/**
+ * Cards that are the team's own records: each of the team's models names its card with relation "site".
+ * Links of relation "part" or "context" only enrich an archive card; they do not make it a team card.
+ */
+export function teamCardSiteIds(data = catalog) {
+  const creatorTypes = data?.creators ?? {};
+  return new Set((Array.isArray(data?.resources) ? data.resources : [])
+    .filter((resource) => creatorTypes[resource.creator]?.type === TEAM_CREATOR_TYPE)
+    .flatMap((resource) => (resource.sites ?? []).filter((link) => link?.relation === 'site').map((link) => link.siteId)));
+}
+
 /** The classified 3D documentation of one card: measured first, then the site's own before its parts. */
 export function documentationForSite(siteId, data = catalog) {
   const found = [];

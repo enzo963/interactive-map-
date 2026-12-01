@@ -305,6 +305,336 @@
       "action": "downgrade",
       "note": "Source point is rounded to one decimal (error up to ~5 km): precision set to approximate, no pin.",
       "decidedAt": "2026-11-13"
+    },
+    "site-team-al-tahira-catholic-church-interior-during-restoration": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-al-tahira-catholic-church-after-reconsecration": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-main-altar-of-al-tahira-catholic-church": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-side-altar-of-al-tahira-catholic-church": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-carved-cross-panel-hanaya-al-tahira-catholic-church": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-al-tahira-catholic-church-simplified-exterior-model": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-al-tahira-syriac-orthodox-church-interior": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-al-tahira-syriac-orthodox-church-back-yard": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-tahdhib-school-carved-main-entrance": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-carved-marble-candle-panel-al-tahira-orthodox-church": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-defaced-syriac-inscription-al-tahira-orthodox-church": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-armenian-orthodox-church-hosh-al-bay-a": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Hosh al-Bay’a church quarter, Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-rebuilt-house-no-79-old-city-of-mosul": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-burned-iwan-relief-in-a-mosul-courtyard-house": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-war-damaged-room-of-a-traditional-mosul-house": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-collapsed-house-entrance-old-city-of-mosul": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-eroded-marble-wall-of-a-mosul-church": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-carved-marble-blocks-in-an-old-city-alley-mosul": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-carved-marble-door-frame-in-a-destroyed-mosul-house": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Old City of Mosul, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-st-paul-s-monastery-the-cloister": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-st-paul-s-monastery-the-cloister-photogrammetry-only": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-st-paul-s-monastery-the-courtyard": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-st-paul-s-monastery-the-entrance": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-moss-covered-epitaphs-st-paul-s-monastery-i": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-moss-covered-epitaphs-st-paul-s-monastery-ii": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-overgrown-epitaphs-st-paul-s-monastery": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-weathered-epitaphs-st-paul-s-monastery": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-bronze-age-wooden-cup-from-wusterwitz": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-medieval-iron-sword-from-dreetz": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-bronze-age-skull-with-a-trepanation": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-mesolithic-birch-bark-box-from-friesack": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-mesolithic-willow-bast-fishing-net-from-friesack": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-neolithic-linear-pottery-bowl": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-slavic-period-pottery-vessel": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-aurochs-skeleton-from-potsdam-schlaatz": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-bronze-age-container-from-the-werbellinsee-hoard": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-familie-family-sculpture-by-anja-glaser": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Paulikloster, Brandenburg an der Havel, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Recorded in Germany during the team’s workshop at the Brandenburg State Archaeological Museum. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-foundations-of-the-ishtar-gate-babylon": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Babylon, near Hillah, not a surveyed point of the object. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-british-brodie-helmet-contemporary-hilla-museum": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Contemporary Hilla Museum, Hillah, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-royal-era-iraqi-traffic-police-helmet": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Contemporary Hilla Museum, Hillah, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-abbasid-marble-column-capital-iraq-museum": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Iraq Museum, Baghdad, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-stucco-qibla-wall-panel-from-the-al-nuri-mosque": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Iraq Museum, Baghdad, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-original-mihrab-of-the-al-nuri-mosque": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Iraq Museum, Baghdad, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-terracotta-lion-from-eshnunna": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Iraq Museum, Baghdad, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-headless-statue-of-the-god-ashur-bel-from-hatra": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Iraq Museum, Baghdad, not a surveyed point of the object. Other team models recorded at the same place share the point by design. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-mudhif-reed-guest-house-interior": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Al-Chibayish, Central Marshes, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-summer-mudhif-interior": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Al-Chibayish, Central Marshes, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-damaged-mudhif-interior": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Al-Chibayish, Central Marshes, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-damaged-mudhif-exterior": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Al-Chibayish, Central Marshes, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-abandoned-mudhif": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Al-Chibayish, Central Marshes, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-mudhif-test-model": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Al-Chibayish, Central Marshes, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-water-buffalo-skulls-from-the-chibayish-marshes": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Al-Chibayish, Central Marshes, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-traditional-marsh-boats-on-a-canal-chibayish": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Al-Chibayish, Central Marshes, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-al-chibayish-marshes-drone-survey": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Al-Chibayish, Central Marshes, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-chibayish-martyrs-monument-and-marshes": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Al-Chibayish, Central Marshes, not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-eanna-ziggurat-uruk": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Uruk (Warka), not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-eanna-ziggurat-uruk-detail": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Uruk (Warka), not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-seleucid-temple-at-uruk-areykal": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Uruk (Warka), not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-seleucid-temple-at-uruk-detail": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Uruk (Warka), not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-team-ruins-of-uruk-detail": {
+      "action": "keep",
+      "note": "Place of recording of a History in Cards team model (coordinates_precision \"recorded-at\"): the pin marks Uruk (Warka), not a surveyed point of the object. Other team models recorded at the same place share the point by design. The governorate is the recorded one; the nearest capital is only a hint. Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-baghdad-iraq-museum": {
+      "action": "keep",
+      "note": "The pins of History in Cards team models recorded at the Iraq Museum share this point by design (precision \"recorded-at\"). Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
+    },
+    "site-nineveh-al-tahira-syriac-catholic-mosul": {
+      "action": "keep",
+      "note": "The pins of History in Cards team models recorded at the Hosh al-Bay’a church complex share this point by design (precision \"recorded-at\"). Set by Claude (Anthropic) at the team’s request; to be confirmed by the team.",
+      "decidedAt": "2026-11-30"
     }
   }
 }

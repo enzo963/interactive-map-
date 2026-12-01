@@ -4,7 +4,7 @@ import { t, tn } from '../../i18n';
 /** Compact governorate selector: the keyboard- and screen-reader-friendly control for the map. */
 export default function RegionList({ stats, selectedKey, onSelect }) {
   return (
-    <div className="hb-regions" role="group" aria-label={t('Governorates')}>
+    <div className="hb-regions" role="group" aria-label={t('Regions')}>
       {stats.list.map((entry) => (
         <button
           type="button"

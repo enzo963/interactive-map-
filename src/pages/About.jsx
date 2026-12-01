@@ -64,7 +64,7 @@ export default function About() {
         <section className="hb-project__section" aria-labelledby="about-scope">
           <h2 id="about-scope" className="hb-section-title">{t('Our current scope')}</h2>
           <div className="hb-project__prose">
-            <p>{t('The archive currently focuses on northern and central Iraq: Nineveh, Erbil, Duhok, Sulaymaniyah, Kirkuk, Baghdad and Salah al-Din. Coverage grows through research and review; it is not a complete inventory of every heritage place in these governorates.')}</p>
+            <p>{t('The archive covers heritage sites in Iraq, most of them so far in the north and centre: Nineveh, Erbil, Duhok, Sulaymaniyah, Kirkuk, Baghdad and Salah al-Din. Our team’s own 3D documentation adds Babylon, Uruk and the Chibayish marshes in the south, and buildings and objects recorded during a workshop at the Brandenburg State Archaeological Museum in Germany. Coverage grows through research and review; it is not a complete inventory of every heritage place.')}</p>
             <p>{t('A digital record supports access and learning. It does not replace conservation, local knowledge, specialist research or the care of a physical site. Our long-term goal is to connect these forms of knowledge through clear, well-sourced documentation.')}</p>
           </div>
           <div className="hb-project__actions">

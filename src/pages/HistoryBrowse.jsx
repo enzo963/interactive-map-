@@ -7,7 +7,7 @@ import CivilizationEmblem, { PeriodEmblems } from '../components/common/Civiliza
 import StatePanel from '../components/common/StatePanel';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 import { useSearchParams } from '../router/RouterContext';
-import { getAllSites } from '../services/siteService';
+import { useSites } from '../display/DisplayModeContext';
 import { getHistoryGroups, getHistorySites, getUnplacedHistorySites, getRecordedPeriods, matchesRecordedPeriod } from '../utils/history';
 import { searchSites } from '../utils/search';
 import { t, tn } from '../i18n';
@@ -15,7 +15,8 @@ import '../styles/history.css';
 
 export default function HistoryBrowse({ mode = 'timeline', eraId }) {
   const [params, setParams] = useSearchParams();
-  const approved = useMemo(() => getHistorySites(getAllSites()), []);
+  const sites = useSites();
+  const approved = useMemo(() => getHistorySites(sites), [sites]);
   const groups = useMemo(() => getHistoryGroups(approved), [approved]);
   const unplaced = useMemo(() => getUnplacedHistorySites(approved), [approved]);
   const overview = mode === 'overview';

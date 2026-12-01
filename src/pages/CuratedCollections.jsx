@@ -13,7 +13,7 @@ import { Sources } from '../components/site/SiteSections';
 import NotFound from './NotFound';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 import useSiteFilters from '../hooks/useSiteFilters';
-import { getAllSites } from '../services/siteService';
+import { useSites } from '../display/DisplayModeContext';
 import { getCuratedCollection, getCuratedCollections } from '../data/curatedCollections';
 import { applyFilters, getFacets, serializeFilters, sortSites } from '../utils/filterSites';
 import { approvedCover } from '../utils/coverApproval';
@@ -41,7 +41,8 @@ function CollectionCover({ media, site, collection }) {
 }
 
 function CollectionPage({ id }) {
-  const collection = useMemo(() => getCuratedCollection(getAllSites(), id), [id]);
+  const sites = useSites();
+  const collection = useMemo(() => getCuratedCollection(sites, id), [sites, id]);
   const { filters, setFilters, clear, activeCount } = useSiteFilters();
   const title = collection ? t(collection.title) : t('Collection not found');
   useDocumentTitle(`${title} — History in Cards`);
@@ -96,7 +97,8 @@ function CollectionPage({ id }) {
 }
 
 function CollectionIndex() {
-  const collections = useMemo(() => getCuratedCollections(getAllSites()), []);
+  const sites = useSites();
+  const collections = useMemo(() => getCuratedCollections(sites), [sites]);
   useDocumentTitle('Curated collections — History in Cards');
   return <main id="main" tabIndex={-1} className="hb-page hb-curated">
     <PageHeader eyebrow={t('Heritage collections')} title={t('Curated collections')}

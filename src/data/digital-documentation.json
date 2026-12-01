@@ -71,9 +71,9 @@
     },
     "HusseinYaseen": {
       "name": "Hussein Yaseen",
-      "type": "researcher",
+      "type": "heritage-bridge",
       "profileUrl": "https://sketchfab.com/HusseinYaseen",
-      "note": "Scans of Mosul churches and heritage, with notes on what was rebuilt."
+      "note": "History in Cards team member. Photogrammetry and LiDAR documentation of Mosul, Uruk, Babylon, the Chibayish marshes and museum collections."
     },
     "Twana_arch": {
       "name": "Twana (architect)",
@@ -329,6 +329,11 @@
       "faceCount": 1998913,
       "sites": [
         {
+          "siteId": "site-team-al-tahira-catholic-church-interior-during-restoration",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
           "siteId": "site-nineveh-al-tahira-syriac-catholic-mosul",
           "relation": "context",
           "note": "The interior of the church of 1859–62 that stands beside the old church."
@@ -337,6 +342,12 @@
       "verification": {
         "method": "sketchfab-api",
         "checkedAt": "2026-11-09"
+      },
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/d1968dc6ad9c4d86aa3294cf880e8857/thumbnails/7785abdc9df04220be81eb74b9dbca95/6e8d38e9e8d34e9d9f7b79bcccfdebdb.jpeg",
+        "width": 720,
+        "height": 405
       }
     },
     {
@@ -357,6 +368,11 @@
       "faceCount": 4995384,
       "sites": [
         {
+          "siteId": "site-team-al-tahira-catholic-church-after-reconsecration",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
           "siteId": "site-nineveh-al-tahira-syriac-catholic-mosul",
           "relation": "context",
           "note": "The church of 1859–62 that stands beside the old church, after its restoration."
@@ -365,6 +381,12 @@
       "verification": {
         "method": "sketchfab-api",
         "checkedAt": "2026-11-09"
+      },
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/86ec414acf074bb793f03a1fe31b33d2/thumbnails/fda3bacc5f6e484ba3e1f242b09f8866/9a9c263115294d0984ee668bf8c4907a.jpeg",
+        "width": 720,
+        "height": 405
       }
     },
     {
@@ -906,6 +928,11 @@
       "faceCount": 7000192,
       "sites": [
         {
+          "siteId": "site-team-al-tahira-syriac-orthodox-church-interior",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
           "siteId": "site-nineveh-old-mosul",
           "relation": "part",
           "note": "The Syriac Orthodox church of al-Tahira of 1895 in the Hosh al-Bay’a, not yet rebuilt."
@@ -914,6 +941,12 @@
       "verification": {
         "method": "sketchfab-api",
         "checkedAt": "2026-11-09"
+      },
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/e739743227c148bcb1a083370c8a5f0a/thumbnails/a21ab6f36a17437bb391e757662095b8/ba99667c79934e3fa62cf1d8419e2376.jpeg",
+        "width": 720,
+        "height": 405
       }
     },
     {
@@ -934,6 +967,11 @@
       "faceCount": 2995820,
       "sites": [
         {
+          "siteId": "site-team-armenian-orthodox-church-hosh-al-bay-a",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
           "siteId": "site-nineveh-old-mosul",
           "relation": "part",
           "note": "The Armenian church in the church complex of the Hosh al-Bay’a."
@@ -942,6 +980,12 @@
       "verification": {
         "method": "sketchfab-api",
         "checkedAt": "2026-11-09"
+      },
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/dc857e4b035447e4980537a6ad7df4d7/thumbnails/c6406445485045e4b0dbf1f05966a5d8/3abe20f351de45ba8a05b11065bf27b7.jpeg",
+        "width": 720,
+        "height": 405
       }
     },
     {
@@ -962,6 +1006,11 @@
       "faceCount": 4726628,
       "sites": [
         {
+          "siteId": "site-team-rebuilt-house-no-79-old-city-of-mosul",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
           "siteId": "site-nineveh-old-mosul",
           "relation": "part",
           "note": "House no. 79 near the Tigris, rebuilt after 2017."
@@ -970,6 +1019,12 @@
       "verification": {
         "method": "sketchfab-api",
         "checkedAt": "2026-11-09"
+      },
+      "place": "mosul-old-city",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/c37c763faa364b0293837e1f1ae96f88/thumbnails/bfa1b6db23ed444d978917cdf147138d/126caa9e851840c4b10a4f0e724656c2.jpeg",
+        "width": 720,
+        "height": 405
       }
     },
     {
@@ -1716,6 +1771,2423 @@
       "verification": {
         "method": "sketchfab-api",
         "checkedAt": "2026-11-09"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "6a7c18e032ff40bbb7b4645cb2f33a38",
+      "url": "https://sketchfab.com/3d-models/6a7c18e032ff40bbb7b4645cb2f33a38",
+      "title": "Burned Mihrab",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A carved iwan wall relief in a courtyard house, burned during the war against IS.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-11-11",
+      "faceCount": 39240,
+      "place": "mosul-old-city",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/6a7c18e032ff40bbb7b4645cb2f33a38/thumbnails/171c01ce7b974f7e9fc43046f367ea56/2bdef4c31bca4841ba22f3736266143a.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-burned-iwan-relief-in-a-mosul-courtyard-house",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "A traditional courtyard house in the old city, damaged in the war against IS."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "650e323f0b4b435cb0112abf45e6d30b",
+      "url": "https://sketchfab.com/3d-models/650e323f0b4b435cb0112abf45e6d30b",
+      "title": "Damaged room chamber",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A room of a traditional courtyard house as found after the war.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-11-11",
+      "faceCount": 100026,
+      "place": "mosul-old-city",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/650e323f0b4b435cb0112abf45e6d30b/thumbnails/9fc1bea2a8c3406c8ab7ff4a92dac9d2/eeac29c52dc44de58bc73abfbbbec52a.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-war-damaged-room-of-a-traditional-mosul-house",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "A traditional courtyard house in the old city, damaged in the war against IS."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "9852e7f716834f2aadf5f0df298bb0bf",
+      "url": "https://sketchfab.com/3d-models/9852e7f716834f2aadf5f0df298bb0bf",
+      "title": "Collapsed door front",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A collapsed house entrance as found after the war.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-11-11",
+      "faceCount": 97929,
+      "place": "mosul-old-city",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/9852e7f716834f2aadf5f0df298bb0bf/thumbnails/019ffc0df2cd4b708df0a703ab568c95/5aa7e47151e8497a8f77eb8c805d597b.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-collapsed-house-entrance-old-city-of-mosul",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "A traditional courtyard house in the old city, damaged in the war against IS."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "436db2b866cf4c0f8bf9a6199c505e7c",
+      "url": "https://sketchfab.com/3d-models/436db2b866cf4c0f8bf9a6199c505e7c",
+      "title": "Eroded marble wall",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "Marble facing eroded by roof run-off, exposing the limestone core.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-11-08",
+      "faceCount": 25000,
+      "place": "mosul-old-city",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/436db2b866cf4c0f8bf9a6199c505e7c/thumbnails/e8f1c348837543f397fe5e8e4651fec6/129d1ec08a524fe69f6f3751104b03e7.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-eroded-marble-wall-of-a-mosul-church",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "The outer wall of one of the churches of the old city."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "96abcafaeedf4bcc8a189e9468e4741e",
+      "url": "https://sketchfab.com/3d-models/96abcafaeedf4bcc8a189e9468e4741e",
+      "title": "Variable-axes Topographical Maps",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Described by its creators as a way to visualise large photogrammetry models.",
+      "depicts": "A demonstration of variable-axes topographic maps (ARCHIVING 2026 proposal).",
+      "license": "CC Attribution",
+      "licenseUrl": "",
+      "published": "2026-06-16",
+      "faceCount": 0,
+      "place": "studies",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/96abcafaeedf4bcc8a189e9468e4741e/thumbnails/01b1bb5894754a089d525261eff4ae5d/ae7a3e01e24d4c169c8ed2dca5ac4230.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-variable-axes-topographic-maps-method-study",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "179976775e424cf99b98f5fa9b018c99",
+      "url": "https://sketchfab.com/3d-models/179976775e424cf99b98f5fa9b018c99",
+      "title": "St. Paul's Cloister (Photogrammetry only)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Described by its creator as built from about 2,950 photographs without LiDAR.",
+      "depicts": "The cloister of St. Paul’s Monastery, from photographs only.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-03-16",
+      "faceCount": 670383,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/179976775e424cf99b98f5fa9b018c99/thumbnails/89e2db3724ed4f32a5d047d67060ba65/24b2d1c14e8f4aa184e813a864da9c8b.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-st-paul-s-monastery-the-cloister-photogrammetry-only",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "b2b05aeff12947209948515321678760",
+      "url": "https://sketchfab.com/3d-models/b2b05aeff12947209948515321678760",
+      "title": "Ishtar gate foundation",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "The surviving foundations of the Ishtar Gate.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-28",
+      "faceCount": 74505,
+      "place": "babylon",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/b2b05aeff12947209948515321678760/thumbnails/d7df21f60877480888940490bdc0dc22/f072466d2eba4d309a13706ce020a7bc.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-foundations-of-the-ishtar-gate-babylon",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "987cbb31b7ee4e88927f549379f8173f",
+      "url": "https://sketchfab.com/3d-models/987cbb31b7ee4e88927f549379f8173f",
+      "title": "British Army Mark II Brodie helmet",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A British Mk II helmet of the 1920 revolt period, in the Contemporary Hilla Museum.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-28",
+      "faceCount": 19508,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/987cbb31b7ee4e88927f549379f8173f/thumbnails/e8d7ffa853154db3a3686bdb049c611d/0f156cd4deca40c88053647e1b82b0c2.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-british-brodie-helmet-contemporary-hilla-museum",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "ece5a487783a46dbac4eb6cca6c67cb2",
+      "url": "https://sketchfab.com/3d-models/ece5a487783a46dbac4eb6cca6c67cb2",
+      "title": "Iraqi Royal traffic police helmet",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A traffic police helmet of the royal era, in the Contemporary Hilla Museum.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-28",
+      "faceCount": 49993,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/ece5a487783a46dbac4eb6cca6c67cb2/thumbnails/83a2a72641f74e9fb881d0c1744600cf/6ac03e37df804c7c9933f32192287c70.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-royal-era-iraqi-traffic-police-helmet",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "9a0754877b29431eab7409f73b83b26e",
+      "url": "https://sketchfab.com/3d-models/9a0754877b29431eab7409f73b83b26e",
+      "title": "St. Paul's Monastery (The Cloister)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "laser-scan-and-photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "The creator lists 9 LiDAR scans and about 2,950 photographs.",
+      "depicts": "The cloister of St. Paul’s Monastery.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-16",
+      "faceCount": 499556,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/9a0754877b29431eab7409f73b83b26e/thumbnails/4ee68b6a7f9e4e17861731022e515fb4/79a0e390831e47adbbbfac5216b524d4.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-st-paul-s-monastery-the-cloister",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "e8f2d7a5f9194d03a6e6d1141b8017f1",
+      "url": "https://sketchfab.com/3d-models/e8f2d7a5f9194d03a6e6d1141b8017f1",
+      "title": "St. Paul's Monastery (The Courtyard)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "The courtyard of St. Paul’s Monastery.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-13",
+      "faceCount": 94114,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/e8f2d7a5f9194d03a6e6d1141b8017f1/thumbnails/cd648caa016047a882eb986cb2fabcab/5b3aff68769a4e84829c89d74a00666a.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-st-paul-s-monastery-the-courtyard",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "e54e710facee4a0282e2dccb20c23037",
+      "url": "https://sketchfab.com/3d-models/e54e710facee4a0282e2dccb20c23037",
+      "title": "St. Paul's Monastery (The Entrance)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "The entrance of St. Paul’s Monastery.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-13",
+      "faceCount": 95659,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/e54e710facee4a0282e2dccb20c23037/thumbnails/1a7a6d9f2a88409e817de16667525293/84509cf783fd4cdebba9c6343661bb57.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-st-paul-s-monastery-the-entrance",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "55a3461ab752485596409d864108f4ee",
+      "url": "https://sketchfab.com/3d-models/55a3461ab752485596409d864108f4ee",
+      "title": "Wooden cup",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A Bronze Age wooden cup from Wusterwitz.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 34701,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/55a3461ab752485596409d864108f4ee/thumbnails/8b42573316d24b02a53b274ea749db9e/ff97afb901ab426084161dcf48022384.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-bronze-age-wooden-cup-from-wusterwitz",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "0db2643cc5294752b9b3e26adbae6cb9",
+      "url": "https://sketchfab.com/3d-models/0db2643cc5294752b9b3e26adbae6cb9",
+      "title": "Familie (Family)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "The stone sculpture Familie by Anja Gläser (1992).",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 49989,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/0db2643cc5294752b9b3e26adbae6cb9/thumbnails/442c5585422642b9aa20c39b43a2d0c1/216bbfa12856484687b36469bc761266.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-familie-family-sculpture-by-anja-glaser",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "51e39df302b846258eaf8ff757caf754",
+      "url": "https://sketchfab.com/3d-models/51e39df302b846258eaf8ff757caf754",
+      "title": "Base (pedestal)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "The pedestal of the baptismal font of St. Paul’s Church.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 50264,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/51e39df302b846258eaf8ff757caf754/thumbnails/1a468404e2b94f73ac175161a570ace8/03cc5e76a7444eecbeabc189c7898cca.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-pedestal-of-the-baptismal-font-of-st-paul-s-church",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "301abfbd11f240d7b7cf4a5ac20b74b2",
+      "url": "https://sketchfab.com/3d-models/301abfbd11f240d7b7cf4a5ac20b74b2",
+      "title": "Rusted Medieval Iron Sword",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A rusted medieval iron sword from Dreetz.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 24996,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/301abfbd11f240d7b7cf4a5ac20b74b2/thumbnails/a45997d631f34169878630913d40973b/cdb1e28d280e4fd3882b910852376c75.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-medieval-iron-sword-from-dreetz",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "b409849abdf54a86865010fb25b43363",
+      "url": "https://sketchfab.com/3d-models/b409849abdf54a86865010fb25b43363",
+      "title": "Steinbewachsener Kopf (Stone-Grown Head)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "The stone sculpture Steinbewachsener Kopf by Wolf Bröll (1992).",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 49996,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/b409849abdf54a86865010fb25b43363/thumbnails/9c30eadb0ce44d7f830828cdf1be5a91/8ffdb2b6ba194af582b4de763bfe5a51.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-steinbewachsener-kopf-stone-grown-head-sculpture-by-wolf-broll",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "6e2c3f58245e4eb286b07eca0c6e4411",
+      "url": "https://sketchfab.com/3d-models/6e2c3f58245e4eb286b07eca0c6e4411",
+      "title": "Mossy Stone Reliefs (Epitaphs)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "Moss-covered stone epitaphs on the outer walls of St. Paul’s Monastery.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 50002,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/6e2c3f58245e4eb286b07eca0c6e4411/thumbnails/d8000cd973b245d0bee522394a16cf51/283e42d0f0234ab3bf370589d5ad4c11.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-moss-covered-epitaphs-st-paul-s-monastery-i",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "839e13ea56d5473b9f2917eb378de516",
+      "url": "https://sketchfab.com/3d-models/839e13ea56d5473b9f2917eb378de516",
+      "title": "Overgrown Stone Reliefs (Epitaphs)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "Overgrown stone epitaphs on the outer walls of St. Paul’s Monastery.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 49995,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/839e13ea56d5473b9f2917eb378de516/thumbnails/9122a342b1fc4472a523770854b0a6fd/effad5f5d5874ed2b4854ae7ad659849.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-overgrown-epitaphs-st-paul-s-monastery",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "70ac9541e8dd485b8fe6435b3ad06552",
+      "url": "https://sketchfab.com/3d-models/70ac9541e8dd485b8fe6435b3ad06552",
+      "title": "Mossy Stone Reliefs (Epitaphs)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "Moss-covered stone epitaphs on the outer walls of St. Paul’s Monastery.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 49994,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/70ac9541e8dd485b8fe6435b3ad06552/thumbnails/1efe7939f3b849d5a081a5ae9b5ca76c/7d8ba083efbb46bcbb22dff8503a05c7.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-moss-covered-epitaphs-st-paul-s-monastery-ii",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "73d992e53e8247bdb1ad10945b1e3c32",
+      "url": "https://sketchfab.com/3d-models/73d992e53e8247bdb1ad10945b1e3c32",
+      "title": "Human skull",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A Bronze Age human skull with a healed trepanation.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 35112,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/73d992e53e8247bdb1ad10945b1e3c32/thumbnails/93b61668408847849caa7c716ea683c6/dc2bdff3a8ab4871b0f7de17d9702413.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-bronze-age-skull-with-a-trepanation",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "45b9d66e50f34a35a18190ca20ae8b80",
+      "url": "https://sketchfab.com/3d-models/45b9d66e50f34a35a18190ca20ae8b80",
+      "title": "Mesolithic box",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A Mesolithic birch-bark box from Friesack.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 24795,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/45b9d66e50f34a35a18190ca20ae8b80/thumbnails/524ed91066d34a119da27b73a7665545/36749b8b25ea48c78bda0c36fa507446.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-mesolithic-birch-bark-box-from-friesack",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "90204fc77f59410d94b512ab2f3ca8bd",
+      "url": "https://sketchfab.com/3d-models/90204fc77f59410d94b512ab2f3ca8bd",
+      "title": "Mesolithic fishing net",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A Mesolithic willow-bast fishing net from Friesack.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 24908,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/90204fc77f59410d94b512ab2f3ca8bd/thumbnails/df3f043cee8d427da696605d0d752037/b634f50cf7ae40a7a378469bc8465a55.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-mesolithic-willow-bast-fishing-net-from-friesack",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "152424e4d4fe4a558946cc2f93192626",
+      "url": "https://sketchfab.com/3d-models/152424e4d4fe4a558946cc2f93192626",
+      "title": "Neolithic bowl",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A Neolithic bowl of the Linear Pottery culture.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 24993,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/152424e4d4fe4a558946cc2f93192626/thumbnails/38f4f0c18947461cbb7be8714eb0058f/89b77f9ad5fe46b5b8881a47e328b54c.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-neolithic-linear-pottery-bowl",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "915e5680b6c6407e9ef461af9ea02755",
+      "url": "https://sketchfab.com/3d-models/915e5680b6c6407e9ef461af9ea02755",
+      "title": "weathered Stone Reliefs (Epitaphs)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "Weathered stone epitaphs on the outer walls of St. Paul’s Monastery.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 49994,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/915e5680b6c6407e9ef461af9ea02755/thumbnails/069795c1092d4b8e96783d8e5b549a79/12f91748c1dc4aceaaf8ae6f9de8dd80.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-weathered-epitaphs-st-paul-s-monastery",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "de733ce91a4649879a79825846c64e94",
+      "url": "https://sketchfab.com/3d-models/de733ce91a4649879a79825846c64e94",
+      "title": "Slavic Vessel",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A Slavic-period pottery vessel.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 24986,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/de733ce91a4649879a79825846c64e94/thumbnails/656f219ca5ad43d8b670ab85ecdca907/fcdbedd62e954255ae38ff2263f2b68e.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-slavic-period-pottery-vessel",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "d9c83aac42114f46acb542b209d86533",
+      "url": "https://sketchfab.com/3d-models/d9c83aac42114f46acb542b209d86533",
+      "title": "The skeleton of Aurochs",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "An early Stone Age aurochs skeleton from Potsdam-Schlaatz.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 49761,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/d9c83aac42114f46acb542b209d86533/thumbnails/9ced7b02e7c749b6bdd15ce90cf9610b/0ed4ddebe8944635a15fb085cc1becd3.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-aurochs-skeleton-from-potsdam-schlaatz",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "269b2f37784443f196bfdf0af08997f4",
+      "url": "https://sketchfab.com/3d-models/269b2f37784443f196bfdf0af08997f4",
+      "title": "Bronze container",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A Bronze Age container from the Werbellin lake hoard, repaired with 3D-printed parts.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-02-12",
+      "faceCount": 49988,
+      "place": "brandenburg",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/269b2f37784443f196bfdf0af08997f4/thumbnails/a0517d24ab7243af89f6addcb081de2a/b59408f7c5374e11bcdd599f37418628.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-bronze-age-container-from-the-werbellinsee-hoard",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "803e0e4e64cf4124ac94fe99e9255e8f",
+      "url": "https://sketchfab.com/3d-models/803e0e4e64cf4124ac94fe99e9255e8f",
+      "title": "Mudhif: Traditional Sumerian Guest house",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Described by its creator as a scan and tagged photogrammetry.",
+      "depicts": "The interior of a reed guest house (mudhif).",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2026-01-31",
+      "faceCount": 490047,
+      "place": "chibayish",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/803e0e4e64cf4124ac94fe99e9255e8f/thumbnails/dd816c5b3a4b4b068cd868038f77cd1e/34e7a22b02f74935a481a3c6a6f7cc7f.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-mudhif-reed-guest-house-interior",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "f5d5154deb5d41a09f00d42b12392025",
+      "url": "https://sketchfab.com/3d-models/f5d5154deb5d41a09f00d42b12392025",
+      "title": "part of The Temple of the Salouqee",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "Part of the ruins of the Seleucid temple (Areykal) as found.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-12-06",
+      "faceCount": 194547,
+      "place": "uruk",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/f5d5154deb5d41a09f00d42b12392025/thumbnails/9bf04dd07a6e4ecbae79aad3dc592a78/e9fe8a59cf464d75898747ed726a7215.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-seleucid-temple-at-uruk-detail",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "8be62dd95dc54fd2bb32e4fcb33ef488",
+      "url": "https://sketchfab.com/3d-models/8be62dd95dc54fd2bb32e4fcb33ef488",
+      "title": "The Temple of the Salouqee (Areykal)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "The ruins of the Seleucid temple (Areykal) as found.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-12-06",
+      "faceCount": 375808,
+      "place": "uruk",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/8be62dd95dc54fd2bb32e4fcb33ef488/thumbnails/0f973ba654d94616b26bb5da049fc203/c03d63a4863c4b178da14e1bfb76e7b2.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-seleucid-temple-at-uruk-areykal",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "b3f95cac541b41a49d5ae88cad7d1e5b",
+      "url": "https://sketchfab.com/3d-models/b3f95cac541b41a49d5ae88cad7d1e5b",
+      "title": "The Eanna Ziggurat",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "The ruins of the Eanna ziggurat as found.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-12-05",
+      "faceCount": 399977,
+      "place": "uruk",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/b3f95cac541b41a49d5ae88cad7d1e5b/thumbnails/963b74a30aeb4c398a453e2501d40370/14c488488a4c4d20aa63f633e122d3bf.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-eanna-ziggurat-uruk",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "7aeef26008544814b4d483e0842e2247",
+      "url": "https://sketchfab.com/3d-models/7aeef26008544814b4d483e0842e2247",
+      "title": "part of Uruk city",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "Part of the ruins of Uruk as found.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-12-05",
+      "faceCount": 247189,
+      "place": "uruk",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/7aeef26008544814b4d483e0842e2247/thumbnails/ba9b4071e0194823ad67fdcd8981f6e5/16155bcd450f421f86cd52c7b6c73196.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-ruins-of-uruk-detail",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "f74f294b4a73412e979e8cfa3b0c800f",
+      "url": "https://sketchfab.com/3d-models/f74f294b4a73412e979e8cfa3b0c800f",
+      "title": "Part of Eanna Ziggurat",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "Part of the Eanna ziggurat as found.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-12-05",
+      "faceCount": 178971,
+      "place": "uruk",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/f74f294b4a73412e979e8cfa3b0c800f/thumbnails/731245ce50304782baf8435dfc011b7c/abc0804036ec4844a2ebb5bf71324bb3.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-eanna-ziggurat-uruk-detail",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "92abc246e2414f3ea39397aa4ea18a4d",
+      "url": "https://sketchfab.com/3d-models/92abc246e2414f3ea39397aa4ea18a4d",
+      "title": "Summer Mudhif interior",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Described by its creator as a scan and tagged photogrammetry.",
+      "depicts": "The interior of a summer mudhif.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-11-23",
+      "faceCount": 50248,
+      "place": "chibayish",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/92abc246e2414f3ea39397aa4ea18a4d/thumbnails/a34a5a2f54ea465e8f3d4e6bc8305659/7a7546cdec704808af6c17d655376d61.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-summer-mudhif-interior",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "c903d428e95e46aeadfff17bb7cfb22c",
+      "url": "https://sketchfab.com/3d-models/c903d428e95e46aeadfff17bb7cfb22c",
+      "title": "Damaged Mudhif interior",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Described by its creator as a scan and tagged photogrammetry.",
+      "depicts": "The interior of a damaged mudhif.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-11-23",
+      "faceCount": 49998,
+      "place": "chibayish",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/c903d428e95e46aeadfff17bb7cfb22c/thumbnails/d36d4ec0a8514f21b93a4fd17f1d3ebe/824bf9001f5b414185492cf350327570.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-damaged-mudhif-interior",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "8cfabbfb36224a92827510b0834075ae",
+      "url": "https://sketchfab.com/3d-models/8cfabbfb36224a92827510b0834075ae",
+      "title": "Damaged Mudhif exterior",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Described by its creator as a scan and tagged photogrammetry.",
+      "depicts": "The exterior of a damaged mudhif.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-11-23",
+      "faceCount": 80180,
+      "place": "chibayish",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/8cfabbfb36224a92827510b0834075ae/thumbnails/debcf87482834e93a3da2631d45fd805/b6300637ed7f4eb78062db741f865b5d.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-damaged-mudhif-exterior",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "738b2f413a1c491d833719f2a5ae9cf7",
+      "url": "https://sketchfab.com/3d-models/738b2f413a1c491d833719f2a5ae9cf7",
+      "title": "Abandoned Mudhif",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A long-abandoned, heavily damaged mudhif.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-11-22",
+      "faceCount": 99996,
+      "place": "chibayish",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/738b2f413a1c491d833719f2a5ae9cf7/thumbnails/374b0c6faade4dea85a638a6bfaea242/e14f9b6b65f84c8cbf2d9ed5c6071268.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-abandoned-mudhif",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "25d2647d9b7c46f8b7e9950dde6bfd47",
+      "url": "https://sketchfab.com/3d-models/25d2647d9b7c46f8b7e9950dde6bfd47",
+      "title": "Water buffalo skulls",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "Two water buffalo skulls from the marshes.",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "",
+      "published": "2025-11-22",
+      "faceCount": 49992,
+      "place": "chibayish",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/25d2647d9b7c46f8b7e9950dde6bfd47/thumbnails/b44f23cc9dd841508bdd6628f6e76a8e/1c19871845fd4190ad47ecf8177b3ff9.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-water-buffalo-skulls-from-the-chibayish-marshes",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "f5847f7a05d549aab7a637b21e990163",
+      "url": "https://sketchfab.com/3d-models/f5847f7a05d549aab7a637b21e990163",
+      "title": "Traditional Mesopotamian boats",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "Traditional boats moored on a canal.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-11-22",
+      "faceCount": 94036,
+      "place": "chibayish",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/f5847f7a05d549aab7a637b21e990163/thumbnails/2606df24d5bb4220871d09f59a0906d9/27207dca54a14d86a9c7040b019a3c2b.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-traditional-marsh-boats-on-a-canal-chibayish",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "82f7468922244b03ab1edde746f936a3",
+      "url": "https://sketchfab.com/3d-models/82f7468922244b03ab1edde746f936a3",
+      "title": "Al-Chibayish Marshes drone scan 1",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "aerial-photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Described by its creator as a drone scan and tagged photogrammetry.",
+      "depicts": "Terrain, water and canals of the marshes from the air.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-11-22",
+      "faceCount": 94606,
+      "place": "chibayish",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/82f7468922244b03ab1edde746f936a3/thumbnails/16f3d3ce329b4cbfb13e0afd04003cb0/2648be961b09455cae815fca0d595bf7.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-al-chibayish-marshes-drone-survey",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "ba247df05b4e48b98d907412aabcdf9f",
+      "url": "https://sketchfab.com/3d-models/ba247df05b4e48b98d907412aabcdf9f",
+      "title": "Martyrs Monument in Al-Chabaish",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "aerial-photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Described by its creator as a drone scan and tagged photogrammetry.",
+      "depicts": "The marshes and the Chibayish Martyrs Monument from the air.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-11-22",
+      "faceCount": 100024,
+      "place": "chibayish",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/ba247df05b4e48b98d907412aabcdf9f/thumbnails/d1ddc55eeea2442c938c86e7273ca5ac/ee1cab056afe40b1b2477ec51ce12f7e.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-chibayish-martyrs-monument-and-marshes",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "79f29e29052f492d86f194a9aabbaced",
+      "url": "https://sketchfab.com/3d-models/79f29e29052f492d86f194a9aabbaced",
+      "title": "Sandbag Barricade",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A sandbag barricade built by IS in the countryside around Mosul.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-09-29",
+      "faceCount": 249996,
+      "place": "mosul-old-city",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/79f29e29052f492d86f194a9aabbaced/thumbnails/66cdb2f71af94a7db36212421b7bbeb7/60c8f639212844dba09af4f3ed42b6b9.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-is-sandbag-barricade-near-mosul",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "1a4bf6eb5723447e891f9fad204d975c",
+      "url": "https://sketchfab.com/3d-models/1a4bf6eb5723447e891f9fad204d975c",
+      "title": "THE BLOODY ALTAR",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Described by its creator as a point cloud from phone photographs processed in RealityCapture.",
+      "depicts": "A stylised point cloud of an altar.",
+      "license": "CC Attribution",
+      "licenseUrl": "",
+      "published": "2025-08-13",
+      "faceCount": 0,
+      "place": "studies",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/1a4bf6eb5723447e891f9fad204d975c/thumbnails/790991ba08964ee28232ef23fa997e69/3c593b2e4a914604942045569ce387f0.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-the-bloody-altar-point-cloud-study",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "3fa5d299968a4b04b90f2a688fd1087c",
+      "url": "https://sketchfab.com/3d-models/3fa5d299968a4b04b90f2a688fd1087c",
+      "title": "COSMIC BENCH",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Described by its creator as a point cloud from phone photographs processed in RealityCapture.",
+      "depicts": "A stylised point cloud of a bench.",
+      "license": "CC Attribution",
+      "licenseUrl": "",
+      "published": "2025-08-13",
+      "faceCount": 0,
+      "place": "studies",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/3fa5d299968a4b04b90f2a688fd1087c/thumbnails/088dd598f9a24599887abd2a698ec362/056c2e0f6e8d403cb3f775cd480325d8.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-cosmic-bench-point-cloud-study",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "86d7c1aabae7467c88c4ae7b9564dc6b",
+      "url": "https://sketchfab.com/3d-models/86d7c1aabae7467c88c4ae7b9564dc6b",
+      "title": "Flower carving marble blocks",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "Carved marble blocks in an alley wall of the destroyed old city.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-07-31",
+      "faceCount": 399999,
+      "place": "mosul-old-city",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/86d7c1aabae7467c88c4ae7b9564dc6b/thumbnails/45ee644d441c483ea6c3252f22f3f25d/6dcba0638eff48ffbfe773fd476cecc0.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-carved-marble-blocks-in-an-old-city-alley-mosul",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "A building in the old city destroyed in the war against IS."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "10edf1116d66436abf88674d6039e5ea",
+      "url": "https://sketchfab.com/3d-models/10edf1116d66436abf88674d6039e5ea",
+      "title": "Flower carving on a door frame",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A carved marble door frame in a destroyed house.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-07-31",
+      "faceCount": 249998,
+      "place": "mosul-old-city",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/10edf1116d66436abf88674d6039e5ea/thumbnails/59ca541702454c859abdf81d1ffd05c9/45af2cc339da4c29b069b4ff15e21936.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-carved-marble-door-frame-in-a-destroyed-mosul-house",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "A building in the old city destroyed in the war against IS."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "057289a8fe644aa1837bd3b043a4589e",
+      "url": "https://sketchfab.com/3d-models/057289a8fe644aa1837bd3b043a4589e",
+      "title": "Abbasid column capital",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A carved marble column capital of the Abbasid period, in the Iraq Museum.",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "",
+      "published": "2025-07-16",
+      "faceCount": 501418,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/057289a8fe644aa1837bd3b043a4589e/thumbnails/b4135c5c29464d6180d12f77b768373a/168dfe96850a4b3da8ba83e44924aa10.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-abbasid-marble-column-capital-iraq-museum",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-baghdad-iraq-museum",
+          "relation": "context",
+          "note": "An object in the Iraq Museum collection."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "567b156df5754174978490b5e86ffe07",
+      "url": "https://sketchfab.com/3d-models/567b156df5754174978490b5e86ffe07",
+      "title": "part of an Assyrian lion statue",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "Part of a Neo-Assyrian alabaster lion statue from Nimrud.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-07-02",
+      "faceCount": 500000,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/567b156df5754174978490b5e86ffe07/thumbnails/f55f547b71ef4e5687b2498a5952e62e/23ec5abdfbb44bc8a67d8bbd69187770.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-fragment-of-a-neo-assyrian-alabaster-lion-from-nimrud",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "0607ea72b28e402f8031c8ee100b19e4",
+      "url": "https://sketchfab.com/3d-models/0607ea72b28e402f8031c8ee100b19e4",
+      "title": "Al Nuri qibla wall",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A 13th-century stucco panel from the qibla wall of the al-Nuri mosque, in the Iraq Museum.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-07-02",
+      "faceCount": 999991,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/0607ea72b28e402f8031c8ee100b19e4/thumbnails/dc13be5ad4a845799f49383bd5f0e810/c856e7e63be143bc885d1a273b7e2f31.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-stucco-qibla-wall-panel-from-the-al-nuri-mosque",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-baghdad-iraq-museum",
+          "relation": "context",
+          "note": "An object in the Iraq Museum collection."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "0f62ce4b37294432ae682f0bc20c9a35",
+      "url": "https://sketchfab.com/3d-models/0f62ce4b37294432ae682f0bc20c9a35",
+      "title": "Samarra fresco decoration",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "Fresco and marble panels from Samarra and Kufa.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-06-28",
+      "faceCount": 740224,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/0f62ce4b37294432ae682f0bc20c9a35/thumbnails/285500ae7ab6454f90f278c4a5ff78cd/17dd781eea364e0fb5453354e43355fe.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-abbasid-fresco-and-marble-panels-from-samarra-and-kufa",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "6c1f3d5138334e66873e0c610e052add",
+      "url": "https://sketchfab.com/3d-models/6c1f3d5138334e66873e0c610e052add",
+      "title": "Mihrab Of al-Khassaki",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "The al-Khassaki mihrab of the 8th century.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-06-28",
+      "faceCount": 749995,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/6c1f3d5138334e66873e0c610e052add/thumbnails/10af00ec277b4d8cab940754b87f802b/6d81bb4743914296a955e44e0a747577.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-mihrab-of-al-khassaki",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "4ee8268c1c94403b97f6fa1c9ec3904b",
+      "url": "https://sketchfab.com/3d-models/4ee8268c1c94403b97f6fa1c9ec3904b",
+      "title": "A slab of Hatra city",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A carved limestone slab from Hatra.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-06-28",
+      "faceCount": 1000001,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/4ee8268c1c94403b97f6fa1c9ec3904b/thumbnails/68129398c45548e4b7dcf2b936d2f00a/5d8a10a24a314a09b2128eb3318d73a8.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-carved-limestone-slab-with-musicians-from-hatra",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "32f38cb05c054039a9dc66544d918f31",
+      "url": "https://sketchfab.com/3d-models/32f38cb05c054039a9dc66544d918f31",
+      "title": "the original Mihrab from al-Nuri Mosque",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "The original mihrab of the al-Nuri mosque, in the Iraq Museum.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-06-28",
+      "faceCount": 749994,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/32f38cb05c054039a9dc66544d918f31/thumbnails/feea64e9310148fa9d5324115eecbb32/84535d63529540d097a82e5d9a698bf9.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-original-mihrab-of-the-al-nuri-mosque",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-baghdad-iraq-museum",
+          "relation": "context",
+          "note": "An object in the Iraq Museum collection."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "1b1b0607326f47598c73111b853ada88",
+      "url": "https://sketchfab.com/3d-models/1b1b0607326f47598c73111b853ada88",
+      "title": "Hatra army leader",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A limestone statue of a Hatrene army leader from the fourth temple of Hatra.",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "",
+      "published": "2025-06-28",
+      "faceCount": 499996,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/1b1b0607326f47598c73111b853ada88/thumbnails/dc00646acb7d48ee91ff02c5fea1b849/02d4d0d103f946d988305805c8b4bdc7.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-statue-of-a-hatrene-army-leader",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "7ffae527d1964fe6aa37cd34504a34eb",
+      "url": "https://sketchfab.com/3d-models/7ffae527d1964fe6aa37cd34504a34eb",
+      "title": "Kassite lion Statue",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A pottery lion statue from Eshnunna, in the Iraq Museum.",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "",
+      "published": "2025-06-28",
+      "faceCount": 499993,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/7ffae527d1964fe6aa37cd34504a34eb/thumbnails/32943a9d4856479c837be06c574e120c/d0a84cf46c7e4b56a493a0090c1b6bef.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-terracotta-lion-from-eshnunna",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-baghdad-iraq-museum",
+          "relation": "context",
+          "note": "An object in the Iraq Museum collection."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "f46e1d9b414644e4b5f7375f5de068af",
+      "url": "https://sketchfab.com/3d-models/f46e1d9b414644e4b5f7375f5de068af",
+      "title": "Headless statue of Ashurbel",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A headless statue of the god Ashur-Bel from Hatra, in the Iraq Museum.",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "",
+      "published": "2025-06-28",
+      "faceCount": 478536,
+      "place": "museum-objects",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/f46e1d9b414644e4b5f7375f5de068af/thumbnails/b5b3c792b9c34b75a48150afbe60a824/56387749880740a1849bb2a78219a0ae.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-headless-statue-of-the-god-ashur-bel-from-hatra",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-baghdad-iraq-museum",
+          "relation": "context",
+          "note": "An object in the Iraq Museum collection."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "6e894da71f144d0db08a781c005745f5",
+      "url": "https://sketchfab.com/3d-models/6e894da71f144d0db08a781c005745f5",
+      "title": "Mudhif (test model)",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A mudhif; its creator labels it a test model.",
+      "license": "CC Attribution",
+      "licenseUrl": "",
+      "published": "2025-05-14",
+      "faceCount": 4142058,
+      "place": "chibayish",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/6e894da71f144d0db08a781c005745f5/thumbnails/748e4b1aac914694b3a2976d1620fac7/2661934c6e294e22accf5e417019916b.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-mudhif-test-model",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "566c43d4611043628646a0736fe0c89a",
+      "url": "https://sketchfab.com/3d-models/566c43d4611043628646a0736fe0c89a",
+      "title": "the back yard of Al-Tahira Orthodox Church",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "The back yard of the church, not yet rebuilt.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-03-16",
+      "faceCount": 3000675,
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/566c43d4611043628646a0736fe0c89a/thumbnails/343c1798ac6647858bad0c5df1c32859/34ec21b73aba4e4faaf718062535bfa3.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-al-tahira-syriac-orthodox-church-back-yard",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "The Syriac Orthodox church of al-Tahira of 1895 in the Hosh al-Bay’a, not yet rebuilt."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "dbe12e98e1f74dda953fa1712ac02830",
+      "url": "https://sketchfab.com/3d-models/dbe12e98e1f74dda953fa1712ac02830",
+      "title": "the front yard of Orthodox Church of Al-Tahira",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "The front yard of the church and the Tahdhib school.",
+      "license": "CC Attribution",
+      "licenseUrl": "",
+      "published": "2025-03-16",
+      "faceCount": 3000901,
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/dbe12e98e1f74dda953fa1712ac02830/thumbnails/32c8095920f841849d47e9ab90b39c26/9f4b649187c243978e74e1e2b3742af2.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-al-tahira-syriac-orthodox-church-front-yard-and-tahdhib-school",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "The Syriac Orthodox church of al-Tahira of 1895 in the Hosh al-Bay’a, not yet rebuilt."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "e9a99d68dbf54ee4991f94efca837433",
+      "url": "https://sketchfab.com/3d-models/e9a99d68dbf54ee4991f94efca837433",
+      "title": "The main entrance of The Tahdhib School",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "The carved main entrance of the Tahdhib school, founded in 1919.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-03-08",
+      "faceCount": 1776162,
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/e9a99d68dbf54ee4991f94efca837433/thumbnails/e5fe4684fabc41b18b9354f22b4427de/5529aa92f1fe4f93af65c28ac1993000.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-tahdhib-school-carved-main-entrance",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "The Tahdhib school of 1919 in the Hosh al-Bay’a."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "bb3349115bff43a19b2762abea4d005a",
+      "url": "https://sketchfab.com/3d-models/bb3349115bff43a19b2762abea4d005a",
+      "title": "Flower carving door frame",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "stated",
+      "methodNote": "Tagged photogrammetry by its creator.",
+      "depicts": "A carved door frame with floral motifs and pine cones.",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "",
+      "published": "2025-03-08",
+      "faceCount": 1615590,
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/bb3349115bff43a19b2762abea4d005a/thumbnails/1cd100d4c7794bff8e72c46fd690339c/8edbde75f8a54e94a25a2449914a8a1c.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-carved-door-frame-with-floral-motifs-al-tahira-orthodox-church",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "The Syriac Orthodox church of al-Tahira of 1895 in the Hosh al-Bay’a, not yet rebuilt."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "1c8b5f9440fb4f0c8282d57ea0eb288a",
+      "url": "https://sketchfab.com/3d-models/1c8b5f9440fb4f0c8282d57ea0eb288a",
+      "title": "The fiery candle holder",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A carved marble candle panel.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-02-17",
+      "faceCount": 1803028,
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/1c8b5f9440fb4f0c8282d57ea0eb288a/thumbnails/a4ad5535bae841aca20714240ab5a4cb/75d908d923814057a891244a2ffa60a7.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-carved-marble-candle-panel-al-tahira-orthodox-church",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "The Syriac Orthodox church of al-Tahira of 1895 in the Hosh al-Bay’a, not yet rebuilt."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "09d70c28583b4dab8e1bcd1d9f7e3334",
+      "url": "https://sketchfab.com/3d-models/09d70c28583b4dab8e1bcd1d9f7e3334",
+      "title": "damaged scripture",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A marble slab with a Syriac inscription defaced during the IS occupation.",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "",
+      "published": "2025-02-17",
+      "faceCount": 1719084,
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/09d70c28583b4dab8e1bcd1d9f7e3334/thumbnails/d51ac82126724e5e9d713907f7931415/9e827ef0c2e740ef99da88b4e2c4f167.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-defaced-syriac-inscription-al-tahira-orthodox-church",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-old-mosul",
+          "relation": "part",
+          "note": "The Syriac Orthodox church of al-Tahira of 1895 in the Hosh al-Bay’a, not yet rebuilt."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "fc49f870e9f140f28dc99e42542cf28a",
+      "url": "https://sketchfab.com/3d-models/fc49f870e9f140f28dc99e42542cf28a",
+      "title": "The main altar of Al-Tahira Catholic Church",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "The main altar, rebuilt with about 60% of its original pieces.",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "",
+      "published": "2025-02-06",
+      "faceCount": 1731369,
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/fc49f870e9f140f28dc99e42542cf28a/thumbnails/87d3168fa1574d9391e13d157f7324d3/f3e4c9113cac4be6baae683a30de8b2d.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-main-altar-of-al-tahira-catholic-church",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-al-tahira-syriac-catholic-mosul",
+          "relation": "context",
+          "note": "The main altar of the church of 1859–62 that stands beside the old church."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "baaef37a49054f53bd630ca2ff34d451",
+      "url": "https://sketchfab.com/3d-models/baaef37a49054f53bd630ca2ff34d451",
+      "title": "The side altar of Al-Tahira Catholic Church",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "The side altar, rebuilt entirely with new pieces.",
+      "license": "All rights reserved",
+      "licenseUrl": "",
+      "published": "2025-02-06",
+      "faceCount": 910325,
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/baaef37a49054f53bd630ca2ff34d451/thumbnails/1e3d331bf0e14e0c90a1f1b2160c9956/6b0ad0efd317434cb957e000094265fb.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-side-altar-of-al-tahira-catholic-church",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-al-tahira-syriac-catholic-mosul",
+          "relation": "context",
+          "note": "The side altar of the church of 1859–62 that stands beside the old church."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "69069a143dd743108a7b44de29af8483",
+      "url": "https://sketchfab.com/3d-models/69069a143dd743108a7b44de29af8483",
+      "title": "Al-tahira's cross wall sculpture",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "A photo-textured mesh recording the surface as found; the creator does not name the method.",
+      "depicts": "A carved cross panel (hanaya) about two metres high.",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "",
+      "published": "2025-02-05",
+      "faceCount": 918068,
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/69069a143dd743108a7b44de29af8483/thumbnails/a5ea15ee08bd46c688e7921b30eaf4d0/0b0c64aac3874310a8fbf9f0ba499049.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-carved-cross-panel-hanaya-al-tahira-catholic-church",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-al-tahira-syriac-catholic-mosul",
+          "relation": "context",
+          "note": "A carved cross of the church of 1859–62 that stands beside the old church."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "provider": "sketchfab",
+      "modelId": "02f3fd0e3e3e46c9a332667e78540dc8",
+      "url": "https://sketchfab.com/3d-models/02f3fd0e3e3e46c9a332667e78540dc8",
+      "title": "low-poly church",
+      "creator": "HusseinYaseen",
+      "type": "3d-model",
+      "documentation": "measured",
+      "method": "photogrammetry",
+      "methodEvidence": "inferred",
+      "methodNote": "Described by its creator as a low-poly scan; a simplified photo-textured mesh.",
+      "depicts": "A simplified exterior of the church.",
+      "license": "CC Attribution-NonCommercial-ShareAlike",
+      "licenseUrl": "",
+      "published": "2025-01-24",
+      "faceCount": 115054,
+      "place": "hosh-al-baya",
+      "thumbnail": {
+        "url": "https://media.sketchfab.com/models/02f3fd0e3e3e46c9a332667e78540dc8/thumbnails/2ed57d5c180041b9ac37877f0644d20f/2ead0e4b58894f5a9ba94bee94204e2d.jpeg",
+        "width": 720,
+        "height": 405
+      },
+      "sites": [
+        {
+          "siteId": "site-team-al-tahira-catholic-church-simplified-exterior-model",
+          "relation": "site",
+          "note": "The team’s own card for this model."
+        },
+        {
+          "siteId": "site-nineveh-al-tahira-syriac-catholic-mosul",
+          "relation": "context",
+          "note": "The exterior of the church of 1859–62 that stands beside the old church."
+        }
+      ],
+      "verification": {
+        "method": "sketchfab-api",
+        "checkedAt": "2026-11-30"
       }
     }
   ]

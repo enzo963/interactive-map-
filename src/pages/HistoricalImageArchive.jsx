@@ -5,7 +5,7 @@ import StatePanel from '../components/common/StatePanel';
 import SmartLink from '../components/common/SmartLink';
 import Gallery from '../components/site/Gallery';
 import { MediaDetails } from '../components/site/HeritageMediaGallery';
-import { getAllSites } from '../services/siteService';
+import { useSites } from '../display/DisplayModeContext';
 import { getArchivalImages } from '../utils/heritageMedia';
 import { normalizeSearchText } from '../utils/search';
 import { useSearchParams } from '../router/RouterContext';
@@ -14,7 +14,8 @@ import { t, tn } from '../i18n';
 import '../styles/heritage-media.css';
 
 export default function HistoricalImageArchive() {
-  const entries = useMemo(() => getArchivalImages(getAllSites()), []);
+  const sites = useSites();
+  const entries = useMemo(() => getArchivalImages(sites), [sites]);
   const [params, setParams] = useSearchParams();
   const query = params.get('q') || '';
   const governorate = params.get('governorate') || '';

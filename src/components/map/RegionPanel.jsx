@@ -33,7 +33,7 @@ export default function RegionPanel({ entry, stats, matching = null, browseHref 
     return (
       <section className="hb-regionpanel" aria-labelledby="region-title">
         <h2 id="region-title" className="hb-regionpanel__title">
-          {t('All governorates')}
+          {t('All regions')}
         </h2>
         <p className="hb-regionpanel__count">{cardsLabel(total)}</p>
         <p className="hb-regionpanel__text">

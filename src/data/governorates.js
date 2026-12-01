@@ -22,6 +22,8 @@ export const GOVERNORATE_CODES = {
   najaf: 'NA',
   qadisiyyah: 'QA',
   wasit: 'WA',
+  // Outside Iraq: the team's documentation of St Paul's Monastery and the Brandenburg State Archaeological Museum.
+  brandenburg: 'BR',
 };
 
 /**
@@ -47,6 +49,7 @@ export const GOVERNORATE_NAMES = {
   salahaldin: 'Salah al-Din',
   sulaymaniyah: 'Sulaymaniyah',
   wasit: 'Wasit',
+  brandenburg: 'Brandenburg (Germany)',
 };
 
 /**
@@ -74,6 +77,7 @@ const ALTERNATIVE_NAMES = {
   najaf: ['An-Najaf', 'Al-Najaf', 'النجف'],
   qadisiyyah: ['Qadisiyah', 'Al-Qadisiyyah', 'Diwaniyah', 'القادسية'],
   wasit: ['Wassit', 'واسط'],
+  brandenburg: ['Brandenburg', 'Brandenburg an der Havel', 'Land Brandenburg', 'براندنبورغ'],
 };
 
 /** Case, accents, punctuation, Arabic letter forms and the word "governorate" removed. */

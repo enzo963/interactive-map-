@@ -1,6 +1,7 @@
 import PageHeader from '../components/common/PageHeader';
 import CardGrid from '../components/common/CardGrid';
 import StatePanel from '../components/common/StatePanel';
+import TeamModels from '../components/site/TeamModels';
 import SmartLink from '../components/common/SmartLink';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 import { getAllSites } from '../services/siteService';
@@ -54,6 +55,8 @@ export default function OurWork() {
             <SmartLink className="hb-link" href="/3d-archive">{t('Browse verified 3D resources')}</SmartLink>
           </div>
         </section>
+
+        <TeamModels sites={getAllSites()} />
 
         <section className="hb-project__section" aria-labelledby="work-photogrammetry">
           <h2 id="work-photogrammetry" className="hb-section-title">{t('Photogrammetry projects')}</h2>

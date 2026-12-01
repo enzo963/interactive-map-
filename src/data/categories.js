@@ -10,6 +10,8 @@ export const CATEGORIES = [
   'Palace', 'Castle', 'Citadel', 'Gate', 'Historic Bridge', 'Historic Building', 'Historic House',
   'Historic Monument', 'Historic School', 'Historic Bath', 'Historic Market', 'Caravanserai', 'Museum',
   'Historic Town', 'Historic Urban Area',
+  // Records of the team's 3D documentation: objects, building details, landscapes and method studies.
+  'Artefact', 'Architectural Element', 'Landscape', 'Digital Study',
 ];
 
 /** Variant → canonical type. Includes the content pipeline's slugs, so imports land on the same filters. */
@@ -21,6 +23,8 @@ export const CATEGORY_ALIASES = {
   'Archaeological Tell': 'Archaeological Site',
   Tell: 'Archaeological Site',
   'Memorial Museum': 'Museum',
+  Artifact: 'Artefact',
+  Object: 'Artefact',
   Fortress: 'Castle',
   Fort: 'Castle',
   Bridge: 'Historic Bridge',

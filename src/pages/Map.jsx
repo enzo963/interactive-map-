@@ -14,7 +14,7 @@ import useSiteFilters from '../hooks/useSiteFilters';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 import useHeaderHeight from '../hooks/useHeaderHeight';
 import { useSearchParams } from '../router/RouterContext';
-import { getAllSites } from '../services/siteService';
+import { useSites } from '../display/DisplayModeContext';
 import { getCuratedCollection } from '../data/curatedCollections';
 import { getGovernorateKey } from '../data/governorates';
 import { hasVerifiedPosition, MAP_POSITION_LABELS } from '../utils/mapPosition';
@@ -44,7 +44,7 @@ const CAN_EDIT = import.meta.env.DEV;
 export default function MapPage() {
   useDocumentTitle('Map — History in Cards');
   useHeaderHeight();
-  const sites = useMemo(() => getAllSites(), []);
+  const sites = useSites();
   const stats = useMemo(() => getGovernorateStats(sites), [sites]);
   const geometry = useMemo(() => getGovernorateGeometry(), []);
   const { filters, setFilters, activeCount } = useSiteFilters();
@@ -208,7 +208,7 @@ export default function MapPage() {
           <header className="hb-mapfirst__intro">
             <p className="hb-eyebrow">{t('Map')}</p>
             <h1 id="map-page-title" className="hb-mapfirst__title">{t('Cards on the map')}</h1>
-            <p className="hb-mapfirst__lede">{t('Choose a governorate to see how many cards it holds and what they are, or filter the archive and select a point.')}</p>
+            <p className="hb-mapfirst__lede">{t('Choose a region to see how many cards it holds and what they are, or filter the archive and select a point.')}</p>
           </header>
 
           <div className="hb-mapx__filters">
@@ -250,8 +250,8 @@ export default function MapPage() {
             <button type="button" className="hb-btn" onClick={() => update({ collection: null })}>{t('Remove collection filter')}</button>
           </div>}
           <section className="hb-mapx__governorates" aria-labelledby="map-governorates">
-            <h2 id="map-governorates" className="hb-mapfirst__h2">{t('Choose a governorate')}</h2>
-            <div className="hb-regions" role="group" aria-label={t('Governorates')}>
+            <h2 id="map-governorates" className="hb-mapfirst__h2">{t('Choose a region')}</h2>
+            <div className="hb-regions" role="group" aria-label={t('Regions')}>
               {stats.list.map((entry) => {
                 const matching = matchingByRegion.get(entry.key) ?? 0;
                 return (
@@ -294,7 +294,7 @@ export default function MapPage() {
           <div className="hb-mapx__summary">
             <div>
               <p role="status" aria-live="polite">
-                <strong>{t(region?.name ?? 'All governorates')}</strong> · {t('{cards} matching · {n} on the map', { cards: cardsLabel(regionResults.length), n: plotted.length })}
+                <strong>{t(region?.name ?? 'All regions')}</strong> · {t('{cards} matching · {n} on the map', { cards: cardsLabel(regionResults.length), n: plotted.length })}
               </p>
               {selected && (
                 <p className="hb-mapx__selected-name">
