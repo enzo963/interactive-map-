@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T00:00:00.000Z",
+  "title": "Design System: History in Cards",
+  "extensions": {
+    "colorMeta": {
+      "saffron-deep": { "role": "primary", "displayName": "Deep Saffron", "canonical": "#8a5a00", "tonalRamp": ["#2b120a", "#4a2013", "#6b2f1b", "#8a3b22", "#8a5a00", "#c28a1a", "#df8f72", "#f2cdbf"] },
+      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "#f2eedc", "tonalRamp": ["#20231a", "#3d3f38", "#6a665a", "#9a9484", "#c9c2b0", "#d9d2b0", "#f2eedc", "#f9f6e8"] },
+      "olive-ink": { "role": "secondary", "displayName": "Olive Ink", "canonical": "#3d4528", "tonalRamp": ["#101410", "#20231a", "#2a312a", "#3d4528", "#56635a", "#7a8a7c", "#a9b5ab", "#d6ddd7"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Serif voice", "purpose": "Brand, page and site names." },
+      "body": { "displayName": "Sans voice", "purpose": "Descriptions and reading text." },
+      "label": { "displayName": "Mono voice", "purpose": "Archive numbers, type stamps, eyebrows." }
+    },
+    "shadows": [
+      { "name": "card-rest", "value": "0 1px 0 rgba(32, 35, 26,0.2), 0 12px 18px -14px rgba(32, 35, 26,0.5)", "purpose": "A card lying on the desk." },
+      { "name": "card-lifted", "value": "0 1px 0 rgba(32, 35, 26,0.2), 0 18px 22px -16px rgba(32, 35, 26,0.55)", "purpose": "Card hover and focus." }
+    ],
+    "motion": [
+      { "name": "hb-ease", "value": "cubic-bezier(0.2, 0.7, 0.2, 1)", "purpose": "Default easing for hover and lift transitions." }
+    ],
+    "breakpoints": [
+      { "name": "narrow", "value": "30rem" },
+      { "name": "small", "value": "40rem" },
+      { "name": "medium", "value": "48rem" },
+      { "name": "large", "value": "62rem" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Primary action: ink fill, turns deep saffron on hover.",
+      "html": "<button class=\"ds-btn-ink\">Explore the map</button>",
+      "css": ".ds-btn-ink{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.7rem 1.4rem;background:#20231a;color:#f2eedc;border:1px solid #20231a;border-radius:2px;font:600 .9rem 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.02em;cursor:pointer;transition:background-color .2s,border-color .2s}.ds-btn-ink:hover{background:#8a5a00;border-color:#8a5a00}.ds-btn-ink:focus-visible{outline:2px solid #8a5a00;outline-offset:3px}"
+    },
+    {
+      "name": "Sand Button",
+      "kind": "button",
+      "refersTo": "button-sand",
+      "description": "Secondary action on paper.",
+      "html": "<button class=\"ds-btn-sand\">Browse decks</button>",
+      "css": ".ds-btn-sand{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.7rem 1.4rem;background:#d9d2b0;color:#20231a;border:1px solid #d9d2b0;border-radius:2px;font:600 .9rem 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.02em;cursor:pointer;transition:background-color .2s}.ds-btn-sand:hover{background:#f9f6e8}.ds-btn-sand:focus-visible{outline:2px solid #8a5a00;outline-offset:3px}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "description": "Underlined link with a saffron rule and a nudging arrow.",
+      "html": "<a class=\"ds-link\" href=\"#\">Read the history</a>",
+      "css": ".ds-link{display:inline-flex;align-items:center;gap:.4em;min-height:2.75rem;font:600 .95rem 'IBM Plex Sans',system-ui,sans-serif;color:#20231a;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;text-decoration-color:#c28a1a}.ds-link::after{content:'\\2192';transition:transform .2s}.ds-link:hover::after{transform:translateX(3px)}"
+    },
+    {
+      "name": "Eyebrow Label",
+      "kind": "chip",
+      "description": "Mono catalogue stamp used above headings.",
+      "html": "<span class=\"ds-eyebrow\">Type V · Ancient</span>",
+      "css": ".ds-eyebrow{font:400 .75rem 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#5a5738}"
+    },
+    {
+      "name": "Heritage Card (simplified)",
+      "kind": "card",
+      "refersTo": "heritage-card",
+      "description": "Grain-textured paper card with a double-line frame and the only shadow in the system.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card__frame\"><div class=\"ds-card__top\"><span>No. 014</span><span>TYPE V</span></div><div class=\"ds-card__img\"></div><h3>Hatra</h3><p>Nineveh · Ancient</p></div></article>",
+      "css": ".ds-card{position:relative;width:14rem;aspect-ratio:5/7.4;background:#f8f5e4;color:#20231a;border:1px solid rgba(32, 35, 26,.7);border-radius:3px;box-shadow:0 1px 0 rgba(32, 35, 26,.2),0 12px 18px -14px rgba(32, 35, 26,.5);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}.ds-card:hover{transform:translateY(-4px);box-shadow:0 1px 0 rgba(32, 35, 26,.2),0 18px 22px -16px rgba(32, 35, 26,.55)}.ds-card__frame{position:absolute;inset:.5rem;display:grid;grid-template-rows:auto 1fr auto auto;gap:.4rem;padding:.5rem;border:1px solid rgba(32, 35, 26,.5)}.ds-card__top{display:flex;justify-content:space-between;font:500 .6rem 'IBM Plex Mono',monospace;letter-spacing:.08em;padding-bottom:.3rem;border-bottom:1px solid rgba(32, 35, 26,.5)}.ds-card__img{background:#d9d2b0;border:1px solid rgba(32, 35, 26,.5)}.ds-card h3{margin:0;font:500 1.15rem 'Newsreader',Georgia,serif}.ds-card p{margin:0;font:400 .65rem 'IBM Plex Sans',sans-serif;color:#5a5738}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Archive Drawer",
+    "overview": "The interface is a curator's card catalogue. The page is warm paper, ruled with hairlines, set in a serif for names and a quiet sans for reading. The cards are the objects: you pull one out, flip it and file it into a deck. Everything around the cards stays flat and calm so that the cards, and the photographs on them, carry the weight.",
+    "keyCharacteristics": [
+      "Paper and ink first. Flat, ruled interface; physical depth reserved for cards, decks and lightboxes.",
+      "Three voices: serif for names, sans for reading, mono for catalogue labels.",
+      "Cards scale with their own width (container queries).",
+      "Light and dark themes share one structure; cards and decks keep the base paper palette.",
+      "Arabic and English are both first-class, so layout must hold under RTL."
+    ],
+    "rules": [
+      { "name": "The Rubric Rule", "body": "Saffron is a rubric: it marks one thing at a time. It is never a large fill or a background.", "section": "colors" },
+      { "name": "The Physical Palette Rule", "body": "Cards, card backs, decks, the footer, lightboxes and embeds reset to the base paper palette in dark mode.", "section": "colors" },
+      { "name": "The Three Voices Rule", "body": "Serif names things, sans explains them, mono catalogues them.", "section": "typography" },
+      { "name": "The Flat Interface Rule", "body": "Panels, buttons and inputs carry no shadow. If a shadow appears, the thing is an object you can hold.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use Deep Saffron (#8a5a00), not the lighter saffron, for any text or focus ring on paper.",
+      "Do keep the card layout identical across types. Vary border, ornament and emblem only.",
+      "Do test every layout in Arabic RTL and English, and in light and dark.",
+      "Do honour reduced motion and the data-motion setting."
+    ],
+    "donts": [
+      "Don't put shadows on panels, buttons or inputs.",
+      "Don't theme the cards; they keep the base paper palette in dark mode.",
+      "Don't use saffron as a large fill.",
+      "Don't round corners beyond 3px on panels and cards."
+    ]
+  }
+}

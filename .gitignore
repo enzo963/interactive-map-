@@ -37,3 +37,6 @@ __pycache__/
 
 # Archives: keep the source folders in git, never zipped copies of them
 *.zip
+
+# Impeccable runtime cache
+.impeccable/hook.cache.json
