@@ -4,24 +4,24 @@
 
   /* Base palette (History in Cards) — the original colours, never themed.
      The themed tokens below point at these; cards and the always-dark bands reset to them. */
-  --p-ink: #1d211e;
-  --p-sand: #ded3c0;
-  --p-paper: #f1ede4;
-  --p-paper-raised: #f8f5ee;
-  --p-earth-text: #5f5646;           /* earth, darkened for AA text on paper */
-  --p-terracotta-deep: #a8482a;      /* terracotta for text/links on paper (AA) */
-  --p-rule: rgba(29, 33, 30, 0.2);
-  --p-rule-strong: rgba(29, 33, 30, 0.55);
-  --p-desk: #e6dcc9;
-  --p-desk-line: rgba(29, 33, 30, 0.06);
-  --p-shadow: rgba(29, 33, 30, 0.1);
-  --p-overlay: rgba(248, 245, 238, 0.94);
+  --p-ink: #20231a;
+  --p-sand: #d9d2b0;
+  --p-paper: #f2eedc;
+  --p-paper-raised: #f9f6e8;
+  --p-earth-text: #5a5738;           /* earth, darkened for AA text on paper */
+  --p-terracotta-deep: #8a5a00;      /* terracotta for text/links on paper (AA) */
+  --p-rule: rgba(32, 35, 26, 0.2);
+  --p-rule-strong: rgba(32, 35, 26, 0.55);
+  --p-desk: #e2dabb;
+  --p-desk-line: rgba(32, 35, 26, 0.06);
+  --p-shadow: rgba(32, 35, 26, 0.1);
+  --p-overlay: rgba(249, 246, 232, 0.94);
 
   /* Not themed */
-  --hb-green: #394238;
-  --hb-earth: #756b59;
-  --hb-brown: #a68b68;
-  --hb-terracotta: #c65f3b;
+  --hb-green: #3d4528;
+  --hb-earth: #7a7552;
+  --hb-brown: #a8946a;
+  --hb-terracotta: #c28a1a;
 
   /* Themed (light is the default) */
   --hb-ink: var(--p-ink);
@@ -55,18 +55,18 @@
    Switched with <html data-theme="dark"> (see src/theme). Only the tokens change. */
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --hb-ink: #ece6d6;
-  --hb-sand: #2a302a;
-  --hb-paper: #151815;
-  --hb-paper-raised: #1d221d;
-  --hb-earth-text: #b5a98f;
-  --hb-terracotta-deep: #e8906b;
-  --hb-rule: rgba(236, 230, 214, 0.18);
-  --hb-rule-strong: rgba(236, 230, 214, 0.5);
-  --hb-desk: #1f251f;
-  --hb-desk-line: rgba(236, 230, 214, 0.06);
+  --hb-ink: #ece7d0;
+  --hb-sand: #262a1c;
+  --hb-paper: #14160f;
+  --hb-paper-raised: #1c1f15;
+  --hb-earth-text: #b8b08a;
+  --hb-terracotta-deep: #e0b04f;
+  --hb-rule: rgba(236, 231, 208, 0.18);
+  --hb-rule-strong: rgba(236, 231, 208, 0.5);
+  --hb-desk: #1b1e14;
+  --hb-desk-line: rgba(236, 231, 208, 0.06);
   --hb-shadow: rgba(0, 0, 0, 0.4);
-  --hb-overlay: rgba(29, 34, 29, 0.94);
+  --hb-overlay: rgba(28, 31, 21, 0.94);
 }
 
 /* Physical objects (cards, decks) and the bands that are dark in both themes keep the base palette. */
@@ -201,3 +201,22 @@ button { font: inherit; color: inherit; }
 }
 :root[data-motion='off'] .hb-card:hover,
 :root[data-motion='off'] .hb-card:focus-within { transform: none !important; }
+
+/* ---------- Original card and deck palette ----------
+   Heritage Cards, card backs, deck piles and the home stack keep the original terracotta/paper colours
+   in every theme, while the rest of the site uses the Olive & Saffron tokens above. */
+.hb-card, .hb-cardback, .hb-deck, .hb-mapfirst__preview, .hb-flip {
+  --hb-ink: #1d211e;
+  --hb-sand: #ded3c0;
+  --hb-paper: #f1ede4;
+  --hb-paper-raised: #f8f5ee;
+  --hb-earth-text: #5f5646;
+  --hb-terracotta-deep: #a8482a;
+  --hb-rule: rgba(29, 33, 30, 0.2);
+  --hb-rule-strong: rgba(29, 33, 30, 0.55);
+  --hb-green: #394238;
+  --hb-earth: #756b59;
+  --hb-brown: #a68b68;
+  --hb-terracotta: #c65f3b;
+}
+.hb-mapfirst__preview { background: var(--hb-paper); color: var(--hb-ink); }

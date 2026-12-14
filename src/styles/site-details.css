@@ -41,7 +41,7 @@
   .hb-gallery li:first-child:not(:last-child) img { aspect-ratio: auto; }
 }
 .hb-lightbox { width: min(92vw, 70rem); max-height: 94vh; padding: 1rem; background: var(--hb-ink); color: var(--hb-sand); border: 0; }
-.hb-lightbox::backdrop { background: rgba(29, 33, 30, 0.88); }
+.hb-lightbox::backdrop { background: rgba(32, 35, 26, 0.88); }
 body:has(.hb-lightbox[open]) { overflow: hidden; }
 .hb-lightbox { max-height: 94dvh; overscroll-behavior: contain; overflow-y: auto; }
 .hb-lightbox:focus-visible { outline: none; }

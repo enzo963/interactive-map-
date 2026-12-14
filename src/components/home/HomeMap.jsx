@@ -81,6 +81,20 @@ export default function HomeMap({ sites, stats }) {
     [focusKey, matches],
   );
   const drawn = draws.at(-1);
+  // Drawing lifts the top card off the pile, tips it while it turns over, and lays it back down.
+  const stackRef = useRef(null);
+  const drawCount = useRef(0);
+  useEffect(() => {
+    const grew = draws.length > drawCount.current;
+    drawCount.current = draws.length;
+    if (!grew || reducedMotion) return;
+    const resting = 'drop-shadow(0 1px 0 rgba(32, 35, 26, 0.2))';
+    stackRef.current?.querySelector('.hb-flip')?.animate([
+      { transform: 'translateY(0) rotate(0deg) scale(1)', filter: resting },
+      { offset: 0.38, transform: 'translateY(-11%) rotate(-3deg) scale(1.05)', filter: 'drop-shadow(0 18px 12px rgba(32, 35, 26, 0.35))' },
+      { transform: 'translateY(0) rotate(0deg) scale(1)', filter: resting },
+    ], { duration: 700, easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)' });
+  }, [draws, reducedMotion]);
   const plotted = visible.filter(hasVerifiedPosition).length;
   const region = regions.find((item) => item.id === focusKey);
 
@@ -174,7 +188,7 @@ export default function HomeMap({ sites, stats }) {
           <p className="sr-only" role="status">{drawn?.name}</p>
           {selected || visible.length > 0 ? (
             <div className="hb-mapfirst__preview-grid">
-              <div className="hb-mapfirst__stack" data-stacked={visible.length > 1}>
+              <div className="hb-mapfirst__stack" data-stacked={visible.length > 1} ref={stackRef}>
                 {selected ? <HeritageCard site={selected} headingLevel={3} priority /> : (
                   <FlipCard
                     flipped={Boolean(drawn)}

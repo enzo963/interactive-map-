@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/styles/history.css"
+        ],
+        "createdAt": "2026-12-14T19:32:56.548Z",
+        "reason": "Claude judgement, not user confirmed: border-left on .hb-history__eras is a neutral timeline spine with dot markers on each li (history.css:10-12), not a decorative card accent; pre-existing."
+      }
+    ]
+  }
+}

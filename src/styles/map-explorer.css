@@ -47,7 +47,7 @@
   margin: 5px;
   background: var(--pin);
   border: 2px solid var(--hb-paper-raised);
-  box-shadow: 0 1px 4px rgba(29, 33, 30, 0.45);
+  box-shadow: 0 1px 4px rgba(32, 35, 26, 0.45);
   transform: rotate(45deg);
   transition: transform 0.15s var(--hb-ease);
 }
@@ -68,7 +68,7 @@
   border-color: #fff;
   animation: hb-pin-pulse 1.6s ease-in-out infinite;
 }
-@keyframes hb-pin-pulse { 50% { box-shadow: 0 0 0 8px rgba(198, 95, 59, 0.25); } }
+@keyframes hb-pin-pulse { 50% { box-shadow: 0 0 0 8px rgba(194, 138, 26, 0.25); } }
 @media (prefers-reduced-motion: reduce) { .hb-pin--draft { animation: none; } }
 
 .hb-cluster-wrap { background: none; border: 0; }
@@ -80,8 +80,8 @@
   border-radius: 50%;
   background: var(--hb-ink);
   color: var(--hb-paper);
-  border: 3px solid rgba(248, 245, 238, 0.85);
-  box-shadow: 0 0 0 4px rgba(29, 33, 30, 0.18);
+  border: 3px solid rgba(249, 246, 232, 0.85);
+  box-shadow: 0 0 0 4px rgba(32, 35, 26, 0.18);
   font-family: var(--hb-font-mono);
   font-size: 0.8rem;
   font-weight: 500;
